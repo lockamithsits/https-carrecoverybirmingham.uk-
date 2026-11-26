@@ -1,36 +1,65 @@
-This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
+# Car Recovery Birmingham — carrecoverybirmingham.uk
 
-## Getting Started
+24/7 emergency car recovery in Birmingham. Open 24 hours, call-only CTA.
+Phone: +44 7725 943641. Apex canonical: https://carrecoverybirmingham.uk/
 
-First, run the development server:
+## Stack
 
-```bash
-npm run dev
-# or
-yarn dev
-# or
-pnpm dev
-# or
-bun dev
-```
+Next.js 16.3.8 (pinned exactly), React 19.2.8, Tailwind v4, static export
+(`output: "export"`, `cacheComponents: false`). No server, no database, no forms.
 
-Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
+## Deploy on Cloudflare Pages (Git connect — recommended)
 
-You can start editing the page by modifying `app/page.tsx`. The page auto-updates as you edit the file.
+Repo: https://github.com/lockamithsits/https-carrecoverybirmingham.uk-.git
 
-This project uses [`next/font`](https://nextjs.org/docs/app/building-your-application/optimizing/fonts) to automatically optimize and load [Geist](https://vercel.com/font), a new font family for Vercel.
+1. Cloudflare dashboard → Workers & Pages → Create → Pages → Connect to Git →
+   select the repo, branch `main`.
+2. Build settings:
+   - Framework preset: **Next.js (Static HTML Export)**
+   - Build command: `npm run build`
+   - Build output directory: `out`
+   - Root directory: `/`
+   - Node version: 20 (if the build fails on the default, set env var
+     `NODE_VERSION=20`)
+   - Environment variables: none needed.
+3. Deploy. First build takes ~2 minutes.
 
-## Learn More
+## After deploy — custom domains + redirect
 
-To learn more about Next.js, take a look at the following resources:
+1. Pages project → Custom domains → add **carrecoverybirmingham.uk** (apex)
+   and **www.carrecoverybirmingham.uk**.
+2. Cloudflare dashboard → Bulk Redirects → create a redirect:
+   `www.carrecoverybirmingham.uk/*` → `https://carrecoverybirmingham.uk/:splat`
+   (301). Do NOT use a `_redirects` file — Bulk Redirects is the correct route.
+3. Check the live site: apex returns 200, www redirects to apex, sitemap serves
+   at https://carrecoverybirmingham.uk/sitemap.xml (5 URLs).
 
-- [Next.js Documentation](https://nextjs.org/docs) - learn about Next.js features and API.
-- [Learn Next.js](https://nextjs.org/learn) - an interactive Next.js tutorial.
+## After deploy — Google Search Console
 
-You can check out [the Next.js GitHub repository](https://github.com/vercel/next.js) - your feedback and contributions are welcome!
+1. GSC → add property `https://carrecoverybirmingham.uk/` → click **Verify**
+   (meta tag + verification file are both in the build already).
+2. Submit sitemap: `https://carrecoverybirmingham.uk/sitemap.xml`.
+3. Request Indexing: home first, then services, ~10–20/day.
 
-## Deploy on Vercel
+## Drag-drop deploy (alternative)
 
-The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
+Zip of the `out/` directory is in the workspace
+(`carrecoverybirmingham-cloudflare-2026-11-26.zip`, 86 entries — under the
+1,000-file cap). Pages → Create → Pages → Upload assets → drop the zip
+contents. Then do the custom-domain + Bulk Redirect + GSC steps above.
 
-Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying) for more details.
+## Project layout
+
+- `src/app/` — pages (home, about, contact, privacy, terms)
+- `src/components/` — Header, Footer, MobileCallBar (call-only CTA)
+- `src/lib/site.ts` — site constants (name, phone, URL)
+- `public/` — favicons, OG image, llms.txt, _headers, GSC verification file
+- `scripts/qa.py` — build QA (titles/metas, canonicals, banned words, sitemap)
+- `INTAKE.md` — confirmed facts + open gates
+- `TOPICAL-MAP.md` — curated keyword map (CORE / HOLD / EXCLUDE)
+
+## Gates (never fill by writing)
+
+Services list, locksmith cluster (workbook cluster — different business, held),
+prices, response-time claims, reviews/ratings, Birmingham base address,
+WhatsApp, photos, business email, GTM. See INTAKE.md.
