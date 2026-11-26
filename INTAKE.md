@@ -14,27 +14,29 @@ another website" + domain + phone + keyword workbook
 - Phone: **+44 7725 943641** (tel:+447725943641) — same number as the sibling
   recovery brands (IM Logistics, Manchester Breakdown Recovery, Breakdown
   Recovery Stockport). Shared phone does NOT make it the same brand.
+- Hours: **Open 24 hours, every day** — CONFIRMED 2026-11-26.
+- CTA: **CALL — emergency-based call to action** — CONFIRMED 2026-11-26.
+  Phone call buttons only. WhatsApp NOT confirmed — held (not excluded).
 
 ## Working defaults (FLAGGED — his word supersedes)
 - Canonical: **APEX** (the URL he pasted; sibling recovery brands are apex).
-- CTA: **call + WhatsApp** (sibling recovery brands: call + WhatsApp).
+- CTA: **call + WhatsApp** (sibling recovery brands: call + WhatsApp). — SUPERSEDED 2026-11-26: owner confirmed CALL, emergency-based; WhatsApp held.
 - Palette: dark navy #0F172A + safety orange #EA580C (distinct from Walsall's
   navy+amber and dental's teal).
 - Stack: Next 16.3.8 pinned exactly, React 19.2.8, Tailwind v4, static export,
   cacheComponents: false, @tailwindcss/turbopack rule (proven dental scaffold).
 
 ## OPEN — one-line owner choices needed before the page build
-1. Canonical: apex or www?
-2. CTA: call only, or call + WhatsApp?
-3. Locksmith cluster (74 keywords in his workbook): EXCLUDE? (Recommendation:
+1. Canonical: apex or www? (Working default: apex.)
+2. Locksmith cluster (74 keywords in his workbook): EXCLUDE? (Recommendation:
    exclude — different business; his locksmith brands already cover it.)
-4. Services he actually offers (workbook assumes them — confirm each):
+3. Services he actually offers (workbook assumes them — confirm each):
    tyre fitting / puncture repair? jump start / flat battery? wrong fuel drain?
    vehicle transport? accident recovery? HGV / van / commercial recovery?
    motorway recovery? fleet / breakdown cover?
-5. Birmingham base address? Hours — Open 24 hours? (Do NOT assume Stockport
-   base; do NOT assume 24h.)
-6. GBP listing? Reviews? Business email? Photos? GSC/GTM?
+4. Birmingham base address? (Do NOT assume Stockport base.)
+5. WhatsApp on the CTA, or call only? GBP listing? Reviews? Business email?
+   Photos? GSC/GTM?
 
 ## Workbook analysis (2026-11-26)
 - 658 keywords, ~80 page clusters (Semrush-style export; 'Pages' sheet is
