@@ -19,7 +19,8 @@ another website" + domain + phone + keyword workbook
   Phone call buttons only. WhatsApp NOT confirmed — held (not excluded).
 
 ## Working defaults (FLAGGED — his word supersedes)
-- Canonical: **APEX** (the URL he pasted; sibling recovery brands are apex).
+- Canonical: **APEX** — CONFIRMED 2026-11-26 (he pasted the apex URL twice;
+  www never mentioned). www → apex via Bulk Redirects.
 - CTA: **call + WhatsApp** (sibling recovery brands: call + WhatsApp). — SUPERSEDED 2026-11-26: owner confirmed CALL, emergency-based; WhatsApp held.
 - Palette: dark navy #0F172A + safety orange #EA580C (distinct from Walsall's
   navy+amber and dental's teal).
@@ -27,15 +28,14 @@ another website" + domain + phone + keyword workbook
   cacheComponents: false, @tailwindcss/turbopack rule (proven dental scaffold).
 
 ## OPEN — one-line owner choices needed before the page build
-1. Canonical: apex or www? (Working default: apex.)
-2. Locksmith cluster (74 keywords in his workbook): EXCLUDE? (Recommendation:
+1. Locksmith cluster (74 keywords in his workbook): EXCLUDE? (Recommendation:
    exclude — different business; his locksmith brands already cover it.)
-3. Services he actually offers (workbook assumes them — confirm each):
+2. Services he actually offers (workbook assumes them — confirm each):
    tyre fitting / puncture repair? jump start / flat battery? wrong fuel drain?
    vehicle transport? accident recovery? HGV / van / commercial recovery?
    motorway recovery? fleet / breakdown cover?
-4. Birmingham base address? (Do NOT assume Stockport base.)
-5. WhatsApp on the CTA, or call only? GBP listing? Reviews? Business email?
+3. Birmingham base address? (Do NOT assume Stockport base.)
+4. WhatsApp on the CTA, or call only? GBP listing? Reviews? Business email?
    Photos? GSC/GTM?
 
 ## Workbook analysis (2026-11-26)
