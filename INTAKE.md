@@ -39,6 +39,10 @@ another website" + domain + phone + keyword workbook
 - Average response time (only if true — brief says "if true").
 - Insured? Licences? DBS? Training? Fleet photos? Real reviews?
 - GBP listing? Competitor URLs (3–5)? GTM ID?
+- Competitors **CONFIRMED 2026-11-26** (2 URLs — brief asked 3–5, he gave 2):
+  https://www.recovery-birmingham.com/ and https://ajrecoverybirmingham.com/
+  (READ-ONLY: entities/structure only, never named on site, never copy
+  their claims/prices/reviews. Gap analysis running.)
 
 ## Working defaults (FLAGGED — his word supersedes)
 - Canonical: **APEX** — CONFIRMED 2026-11-26 (he pasted the apex URL twice;
