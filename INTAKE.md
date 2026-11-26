@@ -17,6 +17,28 @@ another website" + domain + phone + keyword workbook
 - Hours: **Open 24 hours, every day** — CONFIRMED 2026-11-26.
 - CTA: **CALL — emergency-based call to action** — CONFIRMED 2026-11-26.
   Phone call buttons only. WhatsApp NOT confirmed — held (not excluded).
+- Services: **CONFIRMED 2026-11-26 via his rebuild brief** (10):
+  breakdown recovery, flatbed and wheel-lift towing, accident recovery,
+  jump start, tyre change, fuel delivery, lockout, motorway recovery,
+  vehicle transport, scrap/non-runner collection.
+  NOTE on "lockout": roadside vehicle-entry assistance (a recovery service).
+  Key replacement / programming / fob repair stays EXCLUDED — that is the
+  locksmith cluster (a different business; his locksmith brands cover it).
+- Areas: **CONFIRMED 2026-11-26 via his rebuild brief** (11): Birmingham,
+  Solihull, Sutton Coldfield, Edgbaston, Erdington, Handsworth, Smethwick,
+  Dudley, Walsall, Wolverhampton, West Bromwich.
+- Vehicles served: **CONFIRMED 2026-11-26 via his rebuild brief**: cars, vans,
+  motorbikes, EVs/hybrids.
+
+## NEEDED FROM OWNER (brief's blanks + gates — never invent)
+- Legal name, founded year, owner/driver names.
+- WhatsApp number? (CTA lock is CALL; brief implies WhatsApp + a form —
+  both need his explicit word before building.)
+- Business email, Birmingham base address (do NOT assume Stockport base).
+- Price approach: fixed call-out / quote / from-price? Any figures?
+- Average response time (only if true — brief says "if true").
+- Insured? Licences? DBS? Training? Fleet photos? Real reviews?
+- GBP listing? Competitor URLs (3–5)? GTM ID?
 
 ## Working defaults (FLAGGED — his word supersedes)
 - Canonical: **APEX** — CONFIRMED 2026-11-26 (he pasted the apex URL twice;
@@ -27,16 +49,15 @@ another website" + domain + phone + keyword workbook
 - Stack: Next 16.3.8 pinned exactly, React 19.2.8, Tailwind v4, static export,
   cacheComponents: false, @tailwindcss/turbopack rule (proven dental scaffold).
 
-## OPEN — one-line owner choices needed before the page build
+## OPEN — one-line owner choices needed
 1. Locksmith cluster (74 keywords in his workbook): EXCLUDE? (Recommendation:
-   exclude — different business; his locksmith brands already cover it.)
-2. Services he actually offers (workbook assumes them — confirm each):
-   tyre fitting / puncture repair? jump start / flat battery? wrong fuel drain?
-   vehicle transport? accident recovery? HGV / van / commercial recovery?
-   motorway recovery? fleet / breakdown cover?
+   exclude — different business; his locksmith brands already cover it.
+   "Lockout" as a roadside service is CONFIRMED; key work is not.)
+2. WhatsApp on the CTA, or call only? Request form (max 5 fields) — yes or no?
 3. Birmingham base address? (Do NOT assume Stockport base.)
-4. WhatsApp on the CTA, or call only? GBP listing? Reviews? Business email?
-   Photos? GSC/GTM?
+4. Price approach + any figures? Response time (only if true)? Insured?
+   Proof assets (insurance/licences/DBS/training/photos/reviews)?
+5. GBP listing? Competitor URLs (3–5)? Business email? Photos? GTM ID?
 
 ## Workbook analysis (2026-11-26)
 - 658 keywords, ~80 page clusters (Semrush-style export; 'Pages' sheet is
@@ -44,6 +65,8 @@ another website" + domain + phone + keyword workbook
 - 'car recovery birmingham' seed has only 2 keywords — Birmingham-local
   coverage in the workbook is thin; area/district strategy is a v2 question.
 - Curated map in TOPICAL-MAP.md: CORE / HOLD / EXCLUDE.
+- Rebuild brief received 2026-11-26 (Phases 1–9): Phase 1 audit in AUDIT.md.
+  Services + areas + vehicles CONFIRMED via the brief (see above).
 
 ## Gates (never fill by writing)
 Prices / call-out fee, response-time claims, reviews/ratings, address, hours,
