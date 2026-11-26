@@ -35,5 +35,10 @@ export default function sitemap(): MetadataRoute.Sitemap {
     { url: `${BASE}/areas/wolverhampton/`, lastModified: LAST_MODIFIED, changeFrequency: "monthly", priority: 0.8 },
     { url: `${BASE}/areas/west-bromwich/`, lastModified: LAST_MODIFIED, changeFrequency: "monthly", priority: 0.8 },
     { url: `${BASE}/breakdown-safety-guide/`, lastModified: LAST_MODIFIED, changeFrequency: "monthly", priority: 0.8 },
+    { url: `${BASE}/how-to-jump-start-a-car/`, lastModified: LAST_MODIFIED, changeFrequency: "monthly", priority: 0.8 },
+    { url: `${BASE}/what-to-do-after-a-car-accident/`, lastModified: LAST_MODIFIED, changeFrequency: "monthly", priority: 0.8 },
+    { url: `${BASE}/petrol-in-a-diesel-car/`, lastModified: LAST_MODIFIED, changeFrequency: "monthly", priority: 0.8 },
+    { url: `${BASE}/how-to-prepare-for-safe-recovery/`, lastModified: LAST_MODIFIED, changeFrequency: "monthly", priority: 0.8 },
+    { url: `${BASE}/motorcycle-and-4x4-recovery/`, lastModified: LAST_MODIFIED, changeFrequency: "monthly", priority: 0.8 },
   ];
 }

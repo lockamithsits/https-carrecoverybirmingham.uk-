@@ -205,3 +205,21 @@ MISSING = neither live nor planned · [OWNER] = needs owner confirmation.
   were not opened — service list comes from its sitemap + services hub.
 - No live-browser visit, no sign-in, no forms submitted. PageSpeed /
   Core Web Vitals for either competitor were not measured.
+
+## Wave 2 — built 2026-11-26 (commit pending, QA 370/0)
+
+Built with no owner facts needed; nothing here invents prices, response
+times, reviews, addresses or WhatsApp/form. Sitemap is now 33 URLs.
+
+- 4 guides: /how-to-jump-start-a-car/, /what-to-do-after-a-car-accident/
+  (includes the insurance-cover FAQ — generic "check your policy" advice),
+  /petrol-in-a-diesel-car/, /how-to-prepare-for-safe-recovery/ (includes the
+  own-garage FAQ).
+- 1 vehicle page: /motorcycle-and-4x4-recovery/ (motorbikes + 4x4s are
+  confirmed vehicles in the brief; EVs/hybrids section included).
+- Contact page: "Have these details ready" 4-point block (location, make +
+  model, what happened, destination).
+
+Still gated (owner facts needed): prices / cost guide, response-time window,
+reviews + GBP, street address, WhatsApp + form, wider area depth, fleet/taxi
+work, roadside-assistance page, trade angle.

@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
-"""QA for Car Recovery Birmingham Phase 2 build (out/ static export).
+"""QA for Car Recovery Birmingham Wave 2 build (out/ static export).
 Checks titles/metas, apex canonicals, banned words, FAQ byte-match on every
-FAQ page, BreadcrumbList + Service schema, sitemap completeness (28 URLs),
+FAQ page, BreadcrumbList + Service schema, sitemap completeness (33 URLs),
 llms.txt, favicons/OG, built CSS utilities, and no 20+ word shared blocks
 across pages (shingle scan on <main> content).
 Exit 0 = all pass.
@@ -38,6 +38,11 @@ PAGES = {
     "services/index.html": ("https://carrecoverybirmingham.uk/services/", "Services hub"),
     "areas-we-cover/index.html": ("https://carrecoverybirmingham.uk/areas-we-cover/", "Areas hub"),
     "breakdown-safety-guide/index.html": ("https://carrecoverybirmingham.uk/breakdown-safety-guide/", "Safety guide"),
+    "how-to-jump-start-a-car/index.html": ("https://carrecoverybirmingham.uk/how-to-jump-start-a-car/", "Guide jump-start"),
+    "what-to-do-after-a-car-accident/index.html": ("https://carrecoverybirmingham.uk/what-to-do-after-a-car-accident/", "Guide accident"),
+    "petrol-in-a-diesel-car/index.html": ("https://carrecoverybirmingham.uk/petrol-in-a-diesel-car/", "Guide petrol-diesel"),
+    "how-to-prepare-for-safe-recovery/index.html": ("https://carrecoverybirmingham.uk/how-to-prepare-for-safe-recovery/", "Guide prepare"),
+    "motorcycle-and-4x4-recovery/index.html": ("https://carrecoverybirmingham.uk/motorcycle-and-4x4-recovery/", "Guide motorcycle-4x4"),
 }
 for s in SERVICES:
     PAGES[f"services/{s}/index.html"] = (f"https://carrecoverybirmingham.uk/services/{s}/", f"Service {s}")
@@ -120,7 +125,7 @@ for label, html in htmls.items():
             )
             check(f"{label} FAQ JSON-LD byte-matches visible text ({len(ents)} Q&As)", ok)
             break
-check("FAQ pages found (home + 10 services + 10 areas + guide = 22)", faq_pages == 22, str(faq_pages))
+check("FAQ pages found (home + 10 services + 10 areas + 6 guides = 27)", faq_pages == 27, str(faq_pages))
 
 # Home AutomotiveBusiness JSON-LD (layout)
 home = htmls.get("Home", "")
@@ -135,7 +140,7 @@ check("JSON-LD areaServed Birmingham", '"Birmingham"' in home)
 sm = (OUT / "sitemap.xml").read_text(encoding="utf-8") if (OUT / "sitemap.xml").exists() else ""
 locs = re.findall(r"<loc>([^<]+)</loc>", sm)
 expected = sorted(c for c, _ in PAGES.values())
-check("Sitemap = 28 URLs, all apex", len(locs) == 28 and all(l.startswith("https://carrecoverybirmingham.uk/") for l in locs), f"{len(locs)} URLs")
+check("Sitemap = 33 URLs, all apex", len(locs) == 33 and all(l.startswith("https://carrecoverybirmingham.uk/") for l in locs), f"{len(locs)} URLs")
 check("Sitemap covers every page", sorted(locs) == expected,
       f"missing: {sorted(set(expected) - set(locs))} extra: {sorted(set(locs) - set(expected))}")
 rb = (OUT / "robots.txt").read_text(encoding="utf-8") if (OUT / "robots.txt").exists() else ""
@@ -145,7 +150,7 @@ check("manifest.webmanifest present + name", '"name": "Car Recovery Birmingham"'
 
 # llms.txt lists every page
 llms = (OUT / "llms.txt").read_text(encoding="utf-8") if (OUT / "llms.txt").exists() else ""
-check("llms.txt lists all 28 URLs", all(c in llms for c in expected),
+check("llms.txt lists all 33 URLs", all(c in llms for c in expected),
       f"missing: {[c for c in expected if c not in llms]}")
 
 # Static assets
