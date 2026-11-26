@@ -1,0 +1,62 @@
+import type { Metadata } from "next";
+import { PageHero, Section, FaqSection, CallCta, RelatedLinks } from "@/components/PageSections";
+
+export const metadata: Metadata = {
+  title: "24/7 Car Recovery in Walsall | Call Now 07725 943641",
+  description: "Broken down in Walsall? Call 07725 943641 now for 24-hour car recovery. One call is all it takes to arrange recovery, day or night, any day of the year.",
+  alternates: { canonical: "https://carrecoverybirmingham.uk/areas/walsall/" },
+  openGraph: { url: "https://carrecoverybirmingham.uk/areas/walsall/" },
+};
+
+const FAQS = [
+    { question: "Can you recover my car from Walsall town centre?", answer: "Yes. Tell us where in the town centre your car is parked and we will arrange your recovery." },
+    { question: "Can you recover my car from near the M6 in Walsall?", answer: "Yes. The M6 runs past Walsall at junctions 7 and 9. Give us a ring on 07725 943641 with the junction number and the direction you are travelling in." },
+    { question: "Can you recover my car from the A34 in Walsall?", answer: "Yes. The A34 runs from Birmingham through Walsall. Tell us where on the A34 your car is and we will arrange your recovery." },
+    { question: "Can you recover a car in Walsall early in the morning?", answer: "Yes. Call 07725 943641 at any hour — early morning, late at night, or any time in between." },
+];
+
+const breadcrumbJsonLd = {
+  "@context": "https://schema.org",
+  "@type": "BreadcrumbList",
+  itemListElement: [
+    { "@type": "ListItem", position: 1, name: "Home", item: "https://carrecoverybirmingham.uk/" },
+    { "@type": "ListItem", position: 2, name: "Areas We Cover", item: "https://carrecoverybirmingham.uk/areas-we-cover/" },
+    { "@type": "ListItem", position: 3, name: "Walsall", item: "https://carrecoverybirmingham.uk/areas/walsall/" }
+  ],
+};
+
+const RELATED = [
+    { href: "/areas/wolverhampton/", label: "Car Recovery in Wolverhampton" },
+    { href: "/areas/west-bromwich/", label: "Car Recovery in West Bromwich" },
+    { href: "/areas/solihull/", label: "Car Recovery in Solihull" },
+    { href: "/services/motorway-recovery/", label: "Motorway Recovery" },
+];
+
+export default function Page() {
+  return (
+    <>
+      <script
+        type="application/ld+json"
+        dangerouslySetInnerHTML={{ __html: JSON.stringify(breadcrumbJsonLd) }}
+      />
+      <PageHero eyebrow="Car Recovery Birmingham · Open 24 Hours" title="Car Recovery in Walsall" intro="Car trouble in Walsall? Call 07725 943641 and we will arrange your recovery. The phone is answered day and night, every day. Tell us where your car is — the town centre, a side street or near the M6 — and we will arrange it from there." />
+      <Section heading="Car recovery around Walsall">
+        <p>Walsall is a town north-west of Birmingham. The M6 runs past Walsall at junctions 7 and 9, and the A34 runs from Birmingham through Walsall towards Stafford.</p>
+        <p>Walsall town centre sits around the market and the shopping centres, and Walsall railway station is on the line between Birmingham New Street and Rugeley. The town is the centre of the leather trade in the West Midlands.</p>
+      </Section>
+      <Section heading="If you break down in Walsall" tone="grey">
+        <p>Pull off the road if you can and switch on your hazard lights. If you are on the M6, use an emergency area if you can reach one, then leave the car from the left-hand side and wait behind the barrier. Then call 07725 943641 and give us the junction number and the direction you are travelling in.</p>
+        <p>
+          Walsall drivers can read our 
+          <a href="/breakdown-safety-guide/" className="font-semibold text-safety-dark hover:underline">
+            breakdown safety guide
+          </a>
+          .
+        </p>
+      </Section>
+      <FaqSection faqs={FAQS} heading="Questions about car recovery in Walsall" />
+      <RelatedLinks heading="More car recovery near Birmingham" links={RELATED} />
+      <CallCta heading="Broken down in Walsall?" text="Call us now for car recovery in Walsall. We are open 24 hours a day, every day." />
+    </>
+  );
+}

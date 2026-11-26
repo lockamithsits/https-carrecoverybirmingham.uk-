@@ -1,6 +1,6 @@
 import type { Metadata } from "next";
 import Link from "next/link";
-import { SITE } from "@/lib/site";
+import { SITE, SERVICES, AREAS } from "@/lib/site";
 
 export const metadata: Metadata = {
   title: "24/7 Car Recovery Birmingham | Call Now 07725 943641",
@@ -26,7 +26,8 @@ const FAQS = [
   },
   {
     question: "Where does Car Recovery Birmingham operate?",
-    answer: "We operate in Birmingham.",
+    answer:
+      "We operate in Birmingham and the towns around it — Solihull, Sutton Coldfield, Edgbaston, Erdington, Handsworth, Smethwick, Dudley, Walsall, Wolverhampton and West Bromwich.",
   },
 ];
 
@@ -54,7 +55,7 @@ export default function Home() {
             Emergency Car Recovery · Birmingham · Open 24 Hours
           </p>
           <h1 className="mt-3 max-w-2xl text-4xl font-bold leading-tight sm:text-5xl">
-            Car Recovery Birmingham
+            24/7 Car Recovery in Birmingham
           </h1>
           <p className="mt-4 max-w-xl text-lg leading-relaxed text-slate-200">
             Broken down in Birmingham? We are open 24 hours a day, every day. Call now and
@@ -141,6 +142,56 @@ export default function Home() {
               className="font-semibold text-safety-dark hover:underline"
             >
               More about Car Recovery Birmingham →
+            </Link>
+          </p>
+        </div>
+      </section>
+
+      {/* Services */}
+      <section className="bg-white">
+        <div className="mx-auto max-w-5xl px-4 py-14 sm:px-6">
+          <h2 className="text-2xl font-bold text-slate-900 sm:text-3xl">
+            Car recovery services in Birmingham
+          </h2>
+          <ul className="mt-8 grid gap-4 sm:grid-cols-2">
+            {SERVICES.map((s) => (
+              <li key={s.href} className="rounded-xl border border-slate-200 p-5">
+                <Link href={s.href} className="font-semibold text-safety-dark hover:underline">
+                  {s.name} in Birmingham →
+                </Link>
+              </li>
+            ))}
+          </ul>
+          <p className="mt-8">
+            <Link
+              href="/services/"
+              className="font-semibold text-safety-dark hover:underline"
+            >
+              View all car recovery services →
+            </Link>
+          </p>
+        </div>
+      </section>
+
+      {/* Areas */}
+      <section className="bg-slate-50">
+        <div className="mx-auto max-w-5xl px-4 py-14 sm:px-6">
+          <h2 className="text-2xl font-bold text-slate-900 sm:text-3xl">Areas we cover</h2>
+          <ul className="mt-8 grid gap-4 sm:grid-cols-2">
+            {AREAS.map((a) => (
+              <li key={a.href} className="rounded-xl border border-slate-200 bg-white p-5">
+                <Link href={a.href} className="font-semibold text-safety-dark hover:underline">
+                  Car Recovery in {a.name} →
+                </Link>
+              </li>
+            ))}
+          </ul>
+          <p className="mt-8">
+            <Link
+              href="/areas-we-cover/"
+              className="font-semibold text-safety-dark hover:underline"
+            >
+              View all areas we cover →
             </Link>
           </p>
         </div>

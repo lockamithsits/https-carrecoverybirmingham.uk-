@@ -11,10 +11,36 @@
 - Phone: +44 7725 943641
 - Website: https://carrecoverybirmingham.uk/
 - Opening hours: Open 24 hours, every day
+- Services: breakdown recovery, flatbed and wheel-lift towing, accident recovery, jump start, tyre change, fuel delivery, lockout, motorway recovery, vehicle transport, scrap/non-runner collection
+- Areas: Birmingham, Solihull, Sutton Coldfield, Edgbaston, Erdington, Handsworth, Smethwick, Dudley, Walsall, Wolverhampton, West Bromwich
+- Vehicles: cars, vans, motorbikes, EVs/hybrids
 
 ## Pages
 
 - Home: https://carrecoverybirmingham.uk/
+- Services: https://carrecoverybirmingham.uk/services/
+- Breakdown Recovery: https://carrecoverybirmingham.uk/services/breakdown-recovery/
+- Flatbed and Wheel-Lift Towing: https://carrecoverybirmingham.uk/services/flatbed-wheel-lift-towing/
+- Accident Recovery: https://carrecoverybirmingham.uk/services/accident-recovery/
+- Jump Start: https://carrecoverybirmingham.uk/services/jump-start/
+- Tyre Change: https://carrecoverybirmingham.uk/services/tyre-change/
+- Fuel Delivery: https://carrecoverybirmingham.uk/services/fuel-delivery/
+- Vehicle Lockout: https://carrecoverybirmingham.uk/services/lockout/
+- Motorway Recovery: https://carrecoverybirmingham.uk/services/motorway-recovery/
+- Vehicle Transport: https://carrecoverybirmingham.uk/services/vehicle-transport/
+- Scrap and Non-Runner Collection: https://carrecoverybirmingham.uk/services/scrap-non-runner-collection/
+- Areas We Cover: https://carrecoverybirmingham.uk/areas-we-cover/
+- Car Recovery in Solihull: https://carrecoverybirmingham.uk/areas/solihull/
+- Car Recovery in Sutton Coldfield: https://carrecoverybirmingham.uk/areas/sutton-coldfield/
+- Car Recovery in Edgbaston: https://carrecoverybirmingham.uk/areas/edgbaston/
+- Car Recovery in Erdington: https://carrecoverybirmingham.uk/areas/erdington/
+- Car Recovery in Handsworth: https://carrecoverybirmingham.uk/areas/handsworth/
+- Car Recovery in Smethwick: https://carrecoverybirmingham.uk/areas/smethwick/
+- Car Recovery in Dudley: https://carrecoverybirmingham.uk/areas/dudley/
+- Car Recovery in Walsall: https://carrecoverybirmingham.uk/areas/walsall/
+- Car Recovery in Wolverhampton: https://carrecoverybirmingham.uk/areas/wolverhampton/
+- Car Recovery in West Bromwich: https://carrecoverybirmingham.uk/areas/west-bromwich/
+- Breakdown Safety Guide: https://carrecoverybirmingham.uk/breakdown-safety-guide/
 - About: https://carrecoverybirmingham.uk/about/
 - Contact: https://carrecoverybirmingham.uk/contact/
 - Privacy Policy: https://carrecoverybirmingham.uk/privacy/
