@@ -1,0 +1,185 @@
+import type { Metadata } from "next";
+import Link from "next/link";
+import { SITE } from "@/lib/site";
+
+export const metadata: Metadata = {
+  title: "24/7 Car Recovery Birmingham | Call Now 07725 943641",
+  description:
+    "Broken down in Birmingham? Car Recovery Birmingham is open 24 hours a day, every day. Call 07725 943641 now for emergency car recovery help.",
+  alternates: { canonical: "https://carrecoverybirmingham.uk/" },
+  openGraph: { url: "https://carrecoverybirmingham.uk/" },
+};
+
+const FAQS = [
+  {
+    question: "What is Car Recovery Birmingham?",
+    answer:
+      "Car Recovery Birmingham is a car recovery service in Birmingham, open 24 hours a day, every day.",
+  },
+  {
+    question: "How do I contact Car Recovery Birmingham?",
+    answer: "Call us on +44 7725 943641. The phone is answered 24 hours a day, every day.",
+  },
+  {
+    question: "Is Car Recovery Birmingham open at night?",
+    answer: "Yes. We are open 24 hours a day, every day.",
+  },
+  {
+    question: "Where does Car Recovery Birmingham operate?",
+    answer: "We operate in Birmingham.",
+  },
+];
+
+const faqJsonLd = {
+  "@context": "https://schema.org",
+  "@type": "FAQPage",
+  mainEntity: FAQS.map((f) => ({
+    "@type": "Question",
+    name: f.question,
+    acceptedAnswer: { "@type": "Answer", text: f.answer },
+  })),
+};
+
+export default function Home() {
+  return (
+    <>
+      <script
+        type="application/ld+json"
+        dangerouslySetInnerHTML={{ __html: JSON.stringify(faqJsonLd) }}
+      />
+      {/* Hero */}
+      <section className="bg-navy text-white">
+        <div className="mx-auto max-w-5xl px-4 py-16 sm:px-6 sm:py-24">
+          <p className="text-sm font-semibold tracking-wide text-orange-300">
+            Emergency Car Recovery · Birmingham · Open 24 Hours
+          </p>
+          <h1 className="mt-3 max-w-2xl text-4xl font-bold leading-tight sm:text-5xl">
+            Car Recovery Birmingham
+          </h1>
+          <p className="mt-4 max-w-xl text-lg leading-relaxed text-slate-200">
+            Broken down in Birmingham? We are open 24 hours a day, every day. Call now and
+            speak to us.
+          </p>
+          <p className="mt-8">
+            <a
+              href={SITE.phoneHref}
+              className="inline-block rounded-full bg-safety px-8 py-4 text-lg font-bold text-white hover:bg-safety-dark"
+            >
+              Call {SITE.phoneDisplay} Now
+            </a>
+          </p>
+          <p className="mt-4 text-sm text-slate-300">
+            Open 24 hours, every day — including nights, weekends and bank holidays.
+          </p>
+        </div>
+      </section>
+
+      {/* What happens when you call */}
+      <section className="bg-white">
+        <div className="mx-auto max-w-5xl px-4 py-14 sm:px-6">
+          <h2 className="text-2xl font-bold text-slate-900 sm:text-3xl">
+            What happens when you call
+          </h2>
+          <ol className="mt-8 grid gap-6 sm:grid-cols-3">
+            <li className="rounded-xl border border-slate-200 p-6">
+              <p className="text-3xl font-bold text-safety">1</p>
+              <h3 className="mt-3 text-lg font-semibold text-slate-900">Call us</h3>
+              <p className="mt-2 text-slate-700">
+                Call {SITE.phoneShort}. The phone is answered 24 hours a day, every day.
+              </p>
+            </li>
+            <li className="rounded-xl border border-slate-200 p-6">
+              <p className="text-3xl font-bold text-safety">2</p>
+              <h3 className="mt-3 text-lg font-semibold text-slate-900">Tell us where you are</h3>
+              <p className="mt-2 text-slate-700">
+                Tell us where you are in Birmingham and what has happened to your car.
+              </p>
+            </li>
+            <li className="rounded-xl border border-slate-200 p-6">
+              <p className="text-3xl font-bold text-safety">3</p>
+              <h3 className="mt-3 text-lg font-semibold text-slate-900">
+                We arrange your recovery
+              </h3>
+              <p className="mt-2 text-slate-700">
+                We arrange your car recovery from there. Stay somewhere safe while you wait.
+              </p>
+            </li>
+          </ol>
+        </div>
+      </section>
+
+      {/* Why call us */}
+      <section className="bg-slate-50">
+        <div className="mx-auto max-w-5xl px-4 py-14 sm:px-6">
+          <h2 className="text-2xl font-bold text-slate-900 sm:text-3xl">Why call us</h2>
+          <div className="mt-8 grid gap-6 sm:grid-cols-3">
+            <div className="rounded-xl border border-slate-200 bg-white p-6">
+              <h3 className="text-lg font-semibold text-slate-900">Open 24 hours</h3>
+              <p className="mt-2 text-slate-700">
+                Day and night, every day of the year. If your car breaks down at 3am, you can
+                still call us.
+              </p>
+            </div>
+            <div className="rounded-xl border border-slate-200 bg-white p-6">
+              <h3 className="text-lg font-semibold text-slate-900">Birmingham</h3>
+              <p className="mt-2 text-slate-700">
+                Car recovery in Birmingham. Tell us where you are in the city and we will
+                arrange your recovery.
+              </p>
+            </div>
+            <div className="rounded-xl border border-slate-200 bg-white p-6">
+              <h3 className="text-lg font-semibold text-slate-900">One call</h3>
+              <p className="mt-2 text-slate-700">
+                No form to fill in and no account to set up. One call is all it takes to
+                reach us.
+              </p>
+            </div>
+          </div>
+          <p className="mt-8">
+            <Link
+              href="/about/"
+              className="font-semibold text-safety-dark hover:underline"
+            >
+              More about Car Recovery Birmingham →
+            </Link>
+          </p>
+        </div>
+      </section>
+
+      {/* FAQ */}
+      <section className="bg-white">
+        <div className="mx-auto max-w-5xl px-4 py-14 sm:px-6">
+          <h2 className="text-2xl font-bold text-slate-900 sm:text-3xl">
+            Frequently asked questions
+          </h2>
+          <div className="mt-8 space-y-6">
+            {FAQS.map((f) => (
+              <div key={f.question} className="border-b border-slate-200 pb-6 last:border-0">
+                <h3 className="text-lg font-semibold text-slate-900">{f.question}</h3>
+                <p className="mt-2 leading-relaxed text-slate-700">{f.answer}</p>
+              </div>
+            ))}
+          </div>
+        </div>
+      </section>
+
+      {/* Final CTA */}
+      <section className="bg-safety text-white">
+        <div className="mx-auto max-w-5xl px-4 py-14 text-center sm:px-6">
+          <h2 className="text-2xl font-bold sm:text-3xl">Broken down now?</h2>
+          <p className="mx-auto mt-3 max-w-xl text-lg text-orange-50">
+            Call us now. We are open 24 hours a day, every day.
+          </p>
+          <p className="mt-8">
+            <a
+              href={SITE.phoneHref}
+              className="inline-block rounded-full bg-navy px-8 py-4 text-lg font-bold text-white hover:bg-navy-light"
+            >
+              Call {SITE.phoneDisplay}
+            </a>
+          </p>
+        </div>
+      </section>
+    </>
+  );
+}

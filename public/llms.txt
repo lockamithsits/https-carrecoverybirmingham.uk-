@@ -1,0 +1,22 @@
+# Car Recovery Birmingham — llms.txt
+
+> Car Recovery Birmingham is a car recovery service in Birmingham, open 24 hours a day, every day.
+> Call +44 7725 943641. There is no online form — car recovery is arranged by phone only.
+
+## Business facts
+
+- Name: Car Recovery Birmingham
+- Category: Car Recovery
+- Area: Birmingham, United Kingdom
+- Phone: +44 7725 943641
+- Website: https://carrecoverybirmingham.uk/
+- Opening hours: Open 24 hours, every day
+
+## Pages
+
+- Home: https://carrecoverybirmingham.uk/
+- About: https://carrecoverybirmingham.uk/about/
+- Contact: https://carrecoverybirmingham.uk/contact/
+- Privacy Policy: https://carrecoverybirmingham.uk/privacy/
+- Terms of Use: https://carrecoverybirmingham.uk/terms/
+- Sitemap: https://carrecoverybirmingham.uk/sitemap.xml
