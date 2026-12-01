@@ -1,4 +1,5 @@
 import type { Metadata } from "next";
+import Link from "next/link";
 import { PageHero, Section, FaqSection, CallCta, RelatedLinks } from "@/components/PageSections";
 
 export const metadata: Metadata = {
@@ -53,6 +54,10 @@ export default function Page() {
           </a>
           .
         </p>
+      </Section>
+      <Section heading="Car recovery services in Handsworth" tone="grey">
+        <p>Breakdown recovery in Handsworth covers cars that have stopped on Soho Road, the A41, or in the side streets and car parks around Handsworth Park and Perry Barr. Soho Road is busy, so if your car stops there, turn into a side street or a car park where the car can be reached safely, then call us and tell us where you are.</p>
+        <p>If a tyre is flat, a <Link href="/services/tyre-change/" className="font-semibold text-safety-dark hover:underline">tyre change</Link> swaps it for the spare; if the battery is flat, a <Link href="/services/jump-start/" className="font-semibold text-safety-dark hover:underline">jump start</Link> may get the car going. If you are locked out of your car, <Link href="/services/lockout/" className="font-semibold text-safety-dark hover:underline">lockout help</Link> gets you back in. A car that cannot be driven at all is loaded onto a flatbed and taken to your home or your garage. Cars, vans, motorbikes and electric or hybrid vehicles are all covered in Handsworth.</p>
       </Section>
       <FaqSection faqs={FAQS} heading="Questions about car recovery in Handsworth" />
       <RelatedLinks heading="More car recovery near Handsworth" links={RELATED} />

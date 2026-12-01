@@ -1,4 +1,5 @@
 import type { Metadata } from "next";
+import Link from "next/link";
 import { PageHero, Section, FaqSection, CallCta, RelatedLinks } from "@/components/PageSections";
 
 export const metadata: Metadata = {
@@ -53,6 +54,10 @@ export default function Page() {
           </a>
           .
         </p>
+      </Section>
+      <Section heading="Car recovery services in Edgbaston" tone="grey">
+        <p>Breakdown recovery in Edgbaston covers cars that have stopped on the Bristol Road, the A38, or in the side streets around the cricket ground, the University of Birmingham and the Queen Elizabeth Hospital. If your car is in a car park at the university or the hospital, tell us which car park and which road it is on when you call.</p>
+        <p>After a collision on the Bristol Road, <Link href="/services/accident-recovery/" className="font-semibold text-safety-dark hover:underline">accident recovery</Link> takes the car away from the scene — call 999 first if anyone is hurt. If you are locked out of your car, <Link href="/services/lockout/" className="font-semibold text-safety-dark hover:underline">lockout help</Link> gets you back in; if a tyre is flat, a <Link href="/services/tyre-change/" className="font-semibold text-safety-dark hover:underline">tyre change</Link> swaps it for the spare. Cars, vans, motorbikes and electric or hybrid vehicles are all covered, and the car is taken to your home or your garage.</p>
       </Section>
       <FaqSection faqs={FAQS} heading="Questions about car recovery in Edgbaston" />
       <RelatedLinks heading="More car recovery near Edgbaston" links={RELATED} />

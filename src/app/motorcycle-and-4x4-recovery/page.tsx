@@ -1,4 +1,5 @@
 import type { Metadata } from "next";
+import Link from "next/link";
 import { PageHero, Section, FaqSection, CallCta, RelatedLinks } from "@/components/PageSections";
 
 export const metadata: Metadata = {
@@ -50,6 +51,10 @@ export default function Page() {
       <Section heading="Electric and hybrid vehicles">
         <p>If your car is electric or hybrid, say so when you call. The high-voltage battery needs different handling from a petrol or diesel car, and the driver needs to know before they arrive.</p>
         <p>Tell us the make and model, where the car is, and what has happened to it. We will arrange the recovery from there, and we can take the car to your home or your garage.</p>
+      </Section>
+      <Section heading="When a motorbike needs recovery" tone="grey">
+        <p>Motorbikes stop for the same faults as cars — a battery that has gone flat, a tyre that has gone flat, or a bike that has been dropped and will not start. A flat battery may be fixed by a <Link href="/services/jump-start/" className="font-semibold text-safety-dark hover:underline">jump start</Link>, and a flat tyre by a <Link href="/services/tyre-change/" className="font-semibold text-safety-dark hover:underline">tyre change</Link>, if the bike carries a spare wheel. If the bike will not start at all, it is loaded upright and secured for the journey to your home or your garage.</p>
+        <p>A 4x4 can need recovery after a breakdown on the road, or after it has gone off the road and become stuck — on soft ground, in mud, or on a verge. Tell us where the 4x4 is, whether it can roll, and describe the ground around it if you can. If it cannot roll, it may need to be winched onto the vehicle. Both motorbikes and 4x4s are covered by <Link href="/services/breakdown-recovery/" className="font-semibold text-safety-dark hover:underline">breakdown recovery</Link> and <Link href="/services/flatbed-wheel-lift-towing/" className="font-semibold text-safety-dark hover:underline">flatbed and wheel-lift towing</Link>, in Birmingham and the towns around it — see the <Link href="/areas-we-cover/" className="font-semibold text-safety-dark hover:underline">areas we cover</Link>. Our guide on <Link href="/how-to-prepare-for-safe-recovery/" className="font-semibold text-safety-dark hover:underline">how to prepare for safe recovery</Link> explains what to have ready while you wait.</p>
       </Section>
       <FaqSection faqs={FAQS} heading="Questions about motorcycle and 4x4 recovery" />
       <RelatedLinks heading="Motorcycle and 4x4 recovery help" links={RELATED} />

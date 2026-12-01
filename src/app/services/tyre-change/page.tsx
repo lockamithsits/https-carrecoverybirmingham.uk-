@@ -1,4 +1,5 @@
 import type { Metadata } from "next";
+import Link from "next/link";
 import { PageHero, Section, Steps, FaqSection, CallCta, RelatedLinks } from "@/components/PageSections";
 
 export const metadata: Metadata = {
@@ -79,6 +80,10 @@ export default function Page() {
           </a> 
           and tell us what has happened to it.
         </p>
+      </Section>
+      <Section heading="Punctures and damaged tyres" tone="grey">
+        <p>A puncture can come from a nail or a screw in the road, a kerb that catches the sidewall, or a tyre that has worn down over time. A slow puncture lets the air out over days, so the tyre looks low in the morning; a sudden puncture leaves the car sitting on the rim. Either way, do not drive on a flat tyre — it damages the wheel and makes the car hard to steer.</p>
+        <p>Some cars carry a full-size spare wheel, some carry a space-saver spare that is only for short, slow driving to the nearest garage, and some carry no spare at all — only a repair kit or nothing. Tell us whether your car has a spare when you call, and where it is kept. If the wheel itself is damaged, or there is no spare, a tyre change is not possible and we arrange <Link href="/services/breakdown-recovery/" className="font-semibold text-safety-dark hover:underline">breakdown recovery</Link> instead. If you are on a motorway, get to a safe place first — see <Link href="/services/motorway-recovery/" className="font-semibold text-safety-dark hover:underline">motorway recovery</Link> — and call 999 if you are in danger.</p>
       </Section>
       <FaqSection faqs={FAQS} heading="Questions about tyre change" />
       <RelatedLinks heading="Related to tyre change" links={RELATED} />

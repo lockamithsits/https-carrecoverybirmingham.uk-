@@ -52,7 +52,9 @@ export default function Page() {
         <h3 className="mt-8 text-xl font-bold text-slate-900 first:mt-0">Towns around Birmingham</h3>
         <p className="mt-2">We also arrange recovery in Solihull, Sutton Coldfield, Edgbaston, Erdington, Handsworth, Smethwick, Dudley, Walsall, Wolverhampton and West Bromwich.</p>
         <h3 className="mt-8 text-xl font-bold text-slate-900 first:mt-0">On the motorway</h3>
-        <p className="mt-2">If you have broken down on the M6, the M5 or the M42 near Birmingham, call us and tell us the junction number and which direction you are travelling.</p>
+        <p className="mt-2">If you have broken down on the M6, the M5, the M42 or the M54 near Birmingham, call us and tell us the junction number and which direction you are travelling. <a href="/services/motorway-recovery/" className="font-semibold text-safety-dark hover:underline">Motorway recovery</a> covers all four motorways around the city.</p>
+        <h3 className="mt-8 text-xl font-bold text-slate-900 first:mt-0">What help is available in your area</h3>
+        <p className="mt-2">The same services are available in every area we cover: <a href="/services/breakdown-recovery/" className="font-semibold text-safety-dark hover:underline">breakdown recovery</a> for a car that has stopped, <a href="/services/flatbed-wheel-lift-towing/" className="font-semibold text-safety-dark hover:underline">flatbed and wheel-lift towing</a> for a car that cannot be driven, <a href="/services/accident-recovery/" className="font-semibold text-safety-dark hover:underline">accident recovery</a> after a collision, and roadside help for a flat battery, a puncture, an empty tank or locked doors. Vans, motorbikes, 4x4s and electric or hybrid vehicles are covered too. Pick your area below to read what recovery looks like there — the roads, the junctions and the landmarks around it.</p>
       </Section>
       <FaqSection faqs={FAQS} heading="Questions about car recovery near you" />
       <RelatedLinks heading="All areas" links={RELATED} />

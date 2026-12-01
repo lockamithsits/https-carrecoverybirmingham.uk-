@@ -52,6 +52,10 @@ export default function Page() {
         <p>Meet the driver and point out your car. Tell them what is wrong with it, whether it rolls, and whether the steering works. Hand over the keys and check that nothing is left inside before the car is loaded.</p>
         <p>Confirm where the car is going before it is loaded. If the destination has changed since you called, say so now — it is much easier to change the plan before loading than after.</p>
       </Section>
+      <Section heading="Loading: what the driver needs to know" tone="grey">
+        <p>When the recovery vehicle arrives, the driver needs to know three things about your car: whether it rolls, whether the steering works, and whether you have the keys. A car that rolls can be winched or pushed onto the vehicle; a car that cannot roll may need to be lifted. Tell the driver what is wrong with it in a few words, and point out anything that is damaged — a broken wheel, a leaking fluid, a door that will not close.</p>
+        <p>Hand over the keys and check that nothing is left inside before the car is loaded — bags, documents, anything in the boot and the glovebox. Confirm where the car is going before it is loaded: your home, or your garage and its address. If the destination has changed since you called, say so now — it is much easier to change the plan before loading than after. If your car is a van, a motorbike or a 4x4, the same applies: tell the driver the make and model, whether it rolls, and where it needs to go.</p>
+      </Section>
       <FaqSection faqs={FAQS} heading="Questions about preparing for recovery" />
       <RelatedLinks heading="More recovery preparation help" links={RELATED} />
       <CallCta heading="Waiting for recovery?" text="Call us now if anything has changed. We are open 24 hours a day, every day." />

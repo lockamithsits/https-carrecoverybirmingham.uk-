@@ -1,4 +1,5 @@
 import type { Metadata } from "next";
+import Link from "next/link";
 import { PageHero, Section, FaqSection, CallCta, RelatedLinks } from "@/components/PageSections";
 
 export const metadata: Metadata = {
@@ -54,6 +55,10 @@ export default function Page() {
           </a>
           .
         </p>
+      </Section>
+      <Section heading="Car recovery services in Dudley" tone="grey">
+        <p>Breakdown recovery in Dudley covers cars that have stopped in the town centre, on the A461 through the town, or in the side streets around Dudley Castle and the zoo. If your car is on the M5, <Link href="/services/motorway-recovery/" className="font-semibold text-safety-dark hover:underline">motorway recovery</Link> applies — the M5 is near Dudley at junction 2. Tell us the junction number and the direction you are travelling in.</p>
+        <p><Link href="/van-recovery-birmingham/" className="font-semibold text-safety-dark hover:underline">Vans</Link> are recovered in Dudley the same way as cars, and so are motorbikes and electric or hybrid vehicles. A dead battery can often be fixed where the car stands, with a <Link href="/services/jump-start/" className="font-semibold text-safety-dark hover:underline">jump start</Link>; a puncture can be fixed with a <Link href="/services/tyre-change/" className="font-semibold text-safety-dark hover:underline">tyre change</Link> if the car has a spare wheel. Anything worse — a car that will not start, a car with damaged wheels, a car that has been in an accident — goes onto the flatbed for the trip to your home or your garage.</p>
       </Section>
       <FaqSection faqs={FAQS} heading="Questions about car recovery in Dudley" />
       <RelatedLinks heading="More car recovery near Dudley" links={RELATED} />

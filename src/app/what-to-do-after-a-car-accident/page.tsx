@@ -63,6 +63,10 @@ export default function Page() {
         <p>If your car cannot be driven, call 07725 943641. Tell us where the car is, what damage you can see, and whether the wheels and the steering still work. That tells us how the car needs to be loaded.</p>
         <p>We will arrange the recovery by phone and take the car to your home or your garage. Take your belongings with you before the car is loaded, and keep your phone with you so we can reach you.</p>
       </Section>
+      <Section heading="When the car cannot be moved" tone="grey">
+        <p>If the car cannot be driven — a wheel is broken, the steering does not work, or fluid is leaking onto the road — do not try to move it. Tell us what damage you can see when you call, and whether the wheels still turn. A car that cannot roll is loaded onto a flatbed; a car that can still roll may be towed with a wheel-lift. Take your belongings with you before the car is loaded, and keep your phone with you so we can reach you.</p>
+        <p>Your car and your insurance: some policies include recovery, and some do not. Check your policy or ask your insurer — either way, call 07725 943641 and we will arrange the recovery by phone. If the other driver leaves without exchanging details, note the registration number and the make, model and colour of the other car, and report the accident to the police within 24 hours. Keep any paperwork from the scene, including the reference number the police give you.</p>
+      </Section>
       <FaqSection faqs={FAQS} heading="Questions about what to do after an accident" />
       <RelatedLinks heading="More help after an accident" links={RELATED} />
       <CallCta heading="Need your car recovered after an accident?" text="Ring 07725 943641 and we will arrange the recovery. We are open 24 hours a day, every day." />

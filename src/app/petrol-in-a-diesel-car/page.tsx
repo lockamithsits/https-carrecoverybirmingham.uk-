@@ -1,4 +1,5 @@
 import type { Metadata } from "next";
+import Link from "next/link";
 import { PageHero, Section, FaqSection, CallCta, RelatedLinks } from "@/components/PageSections";
 
 export const metadata: Metadata = {
@@ -50,6 +51,10 @@ export default function Page() {
       <Section heading="What about diesel in a petrol car?">
         <p>Diesel in a petrol car is less harmful in small amounts, but it is still the wrong fuel, and the car should not be driven on. Do not start the engine if you have not already, and switch it off if it is running.</p>
         <p>Call 07725 943641 and tell us what happened. We will arrange recovery in the same way, and the car can be taken to your home or your garage.</p>
+      </Section>
+      <Section heading="How wrong fuel damages an engine" tone="grey">
+        <p>Petrol and diesel are different fuels, and a diesel engine is built for diesel. Petrol does not lubricate the way diesel does, so when petrol runs through a diesel engine it can damage the fuel pump and the injectors — the parts that feed fuel to the engine. That is why the damage happens when the engine runs, not while the petrol is simply sitting in the tank. The sooner the engine is stopped, the less fuel is drawn through.</p>
+        <p>Diesel in a petrol car is less harmful in small amounts, but it is still the wrong fuel: the engine may misfire, run roughly, or stop altogether. Either way, the car should not be driven on. At the garage, the tank is drained and the fuel system is checked before the car is driven again. If you are not sure which fuel went in — for example, at a pump you do not usually use — tell us when you call, and we will arrange <Link href="/services/breakdown-recovery/" className="font-semibold text-safety-dark hover:underline">breakdown recovery</Link> to a garage in the same way.</p>
       </Section>
       <FaqSection faqs={FAQS} heading="Questions about petrol in a diesel car" />
       <RelatedLinks heading="More help with fuel problems" links={RELATED} />

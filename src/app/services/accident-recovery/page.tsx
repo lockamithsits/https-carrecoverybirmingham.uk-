@@ -1,4 +1,5 @@
 import type { Metadata } from "next";
+import Link from "next/link";
 import { PageHero, Section, Steps, FaqSection, CallCta, RelatedLinks } from "@/components/PageSections";
 
 export const metadata: Metadata = {
@@ -81,6 +82,10 @@ export default function Page() {
           </a> 
           and tell us what has happened to it.
         </p>
+      </Section>
+      <Section heading="What to tell us after an accident" tone="grey">
+        <p>When you call, tell us where the car is — the street, the car park, or the motorway and the nearest junction — and what damage you can see. A broken wheel, a damaged bumper, a leaking fluid, a door that will not close: each one tells us how the car needs to be loaded. Also tell us whether the wheels still turn and whether the steering still works. A car that cannot roll is loaded onto a flatbed; a car that can still roll may be towed with a wheel-lift.</p>
+        <p>If the car is blocking the road, stay somewhere safe and call us from there — do not stand in the carriageway to inspect the damage. If the accident happened on a motorway, get out on the left-hand side and stand behind the barrier. Our guide on <Link href="/what-to-do-after-a-car-accident/" className="font-semibold text-safety-dark hover:underline">what to do after a car accident</Link> explains the scene, the details to exchange and the recovery, step by step. If anyone is hurt, call 999 first — before you ring us.</p>
       </Section>
       <FaqSection faqs={FAQS} heading="Questions about accident recovery" />
       <RelatedLinks heading="Related to accident recovery" links={RELATED} />

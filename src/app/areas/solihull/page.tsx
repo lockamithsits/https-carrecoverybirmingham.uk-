@@ -1,4 +1,5 @@
 import type { Metadata } from "next";
+import Link from "next/link";
 import { PageHero, Section, FaqSection, CallCta, RelatedLinks } from "@/components/PageSections";
 
 export const metadata: Metadata = {
@@ -54,6 +55,10 @@ export default function Page() {
           </a>
           .
         </p>
+      </Section>
+      <Section heading="Car recovery services in Solihull" tone="grey">
+        <p>Breakdown recovery in Solihull covers cars that have stopped on the A41 Warwick Road, the A34 Stratford Road, or in the town centre — and cars that will not start in a car park at Touchwood or at the railway station. If the car is on the M42, <Link href="/services/motorway-recovery/" className="font-semibold text-safety-dark hover:underline">motorway recovery</Link> applies: tell us the junction number — 4, 5 or 6 — and the direction you are travelling in.</p>
+        <p>A <Link href="/services/flatbed-wheel-lift-towing/" className="font-semibold text-safety-dark hover:underline">recovery truck</Link> can be sent to Birmingham Airport or the National Exhibition Centre — tell us which car park your car is in, near junction 6 of the M42. Vans, motorbikes and electric or hybrid vehicles are covered too. If the battery is flat, a jump start may get the car going; if the tank is empty, fuel delivery brings enough fuel to reach a petrol station; if the car cannot be driven at all, it is loaded onto a flatbed and taken to your home or your garage.</p>
       </Section>
       <FaqSection faqs={FAQS} heading="Questions about car recovery in Solihull" />
       <RelatedLinks heading="More car recovery near Solihull" links={RELATED} />

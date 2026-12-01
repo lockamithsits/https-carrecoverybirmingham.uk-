@@ -36,6 +36,58 @@ export default function About() {
           your car.
         </p>
       </div>
+      <h2 className="mt-12 text-2xl font-bold text-slate-900 sm:text-3xl">
+        How car recovery works
+      </h2>
+      <div className="mt-6 max-w-3xl space-y-5 leading-relaxed text-slate-700">
+        <p>
+          Recovery is arranged by phone. Call {SITE.phoneDisplay}, tell us where your car
+          is and what has happened to it, and we will arrange the recovery from there. We
+          confirm the plan with you on the phone — where the car is, and where it needs to
+          go — before anything is loaded.
+        </p>
+        <p>
+          The car is taken to the place you agree with us: your home, or your garage and
+          its address. If the car cannot be driven, it is loaded onto a flatbed or towed
+          with a wheel-lift, depending on the car and what has happened to it. While you
+          wait, stay somewhere safe and keep your phone with you.
+        </p>
+      </div>
+      <h2 className="mt-12 text-2xl font-bold text-slate-900 sm:text-3xl">Who we help</h2>
+      <div className="mt-6 max-w-3xl space-y-5 leading-relaxed text-slate-700">
+        <p>
+          We help drivers whose car has broken down, drivers who have had an accident, and
+          drivers whose car will not start. We recover cars,{" "}
+          <Link href="/van-recovery-birmingham/" className="font-semibold text-safety-dark hover:underline">
+            vans
+          </Link>
+          ,{" "}
+          <Link href="/motorcycle-and-4x4-recovery/" className="font-semibold text-safety-dark hover:underline">
+            motorbikes and 4x4s
+          </Link>
+          , and electric and hybrid vehicles. A flat battery, a puncture, an empty tank,
+          a locked door, a car with no MOT, or a car at the end of its life — each one has
+          its own service, and you can read about all of them on our{" "}
+          <Link href="/services/" className="font-semibold text-safety-dark hover:underline">
+            services page
+          </Link>
+          .
+        </p>
+      </div>
+      <h2 className="mt-12 text-2xl font-bold text-slate-900 sm:text-3xl">Where we work</h2>
+      <div className="mt-6 max-w-3xl space-y-5 leading-relaxed text-slate-700">
+        <p>
+          We arrange recovery across Birmingham — the city centre and the outer districts —
+          and in the towns around it, including Solihull, Sutton Coldfield, Edgbaston,
+          Erdington, Handsworth, Smethwick, Dudley, Walsall, Wolverhampton and West
+          Bromwich. We also recover cars from the motorways around Birmingham: the M6, the
+          M5, the M42 and the M54. See the full list on our{" "}
+          <Link href="/areas-we-cover/" className="font-semibold text-safety-dark hover:underline">
+            areas page
+          </Link>
+          .
+        </p>
+      </div>
       <p className="mt-10">
         <a
           href={SITE.phoneHref}

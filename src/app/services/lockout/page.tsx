@@ -1,4 +1,5 @@
 import type { Metadata } from "next";
+import Link from "next/link";
 import { PageHero, Section, Steps, FaqSection, CallCta, RelatedLinks } from "@/components/PageSections";
 
 export const metadata: Metadata = {
@@ -79,6 +80,10 @@ export default function Page() {
           </a> 
           and tell us what has happened to it.
         </p>
+      </Section>
+      <Section heading="Locked out at home, at work, or on the road" tone="grey">
+        <p>Lockout help is needed in ordinary places. At home, on the driveway, when the car battery has gone flat overnight and the central locking will not open. At work, in the car park, when the car has locked itself with you outside. On the road, at a petrol station or a shop, when a door handle breaks or the central locking fails. Wherever you are, tell us the place, the make and model of the car, and why the doors will not open.</p>
+        <p>When you call, we will ask whether the car battery is flat, whether the central locking is working, and whether a door handle is broken. That tells us what help your car needs. Once the car is open and you are back in, check whether it will start — if it will not, we arrange <Link href="/services/breakdown-recovery/" className="font-semibold text-safety-dark hover:underline">breakdown recovery</Link> instead. Lockout help is arranged by phone at any hour, day or night, in Birmingham and the towns around it — see the <Link href="/areas-we-cover/" className="font-semibold text-safety-dark hover:underline">areas we cover</Link>.</p>
       </Section>
       <FaqSection faqs={FAQS} heading="Questions about vehicle lockout" />
       <RelatedLinks heading="Related to vehicle lockout" links={RELATED} />

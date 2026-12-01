@@ -1,4 +1,5 @@
 import type { Metadata } from "next";
+import Link from "next/link";
 import { PageHero, Section, FaqSection, CallCta, RelatedLinks } from "@/components/PageSections";
 
 export const metadata: Metadata = {
@@ -53,6 +54,10 @@ export default function Page() {
           </a>
           .
         </p>
+      </Section>
+      <Section heading="Car recovery services in Erdington" tone="grey">
+        <p>Breakdown recovery in Erdington covers cars that have stopped on the High Street, on the Lichfield Road, the A5127, or in the car parks at Fort Shopping Park. If your car is on the M6, <Link href="/services/motorway-recovery/" className="font-semibold text-safety-dark hover:underline">motorway recovery</Link> applies — the M6 runs close to Erdington at junction 5, and Gravelly Hill Interchange, Spaghetti Junction, is nearby at junction 6, where the M6 meets the A38(M) Aston Expressway. Tell us the junction number and the direction you are travelling in.</p>
+        <p>If the battery is flat, a <Link href="/services/jump-start/" className="font-semibold text-safety-dark hover:underline">jump start</Link> may get the car going again; if the car will not start at all, it is loaded onto a <Link href="/services/flatbed-wheel-lift-towing/" className="font-semibold text-safety-dark hover:underline">flatbed or towed with a wheel-lift</Link>. Vans, motorbikes and electric or hybrid vehicles are covered too, and the car is taken to your home or your garage — or to the garage of your choice.</p>
       </Section>
       <FaqSection faqs={FAQS} heading="Questions about car recovery in Erdington" />
       <RelatedLinks heading="More car recovery near Erdington" links={RELATED} />

@@ -1,4 +1,5 @@
 import type { Metadata } from "next";
+import Link from "next/link";
 import { PageHero, Section, FaqSection, CallCta, RelatedLinks } from "@/components/PageSections";
 
 export const metadata: Metadata = {
@@ -45,11 +46,15 @@ export default function Page() {
       </Section>
       <Section heading="Vans we recover" tone="grey">
         <p>We recover vans of different sizes, from small vans to larger ones. If the van is carrying a load, tell us when you call, and whether the van can roll. The driver needs to know before they arrive, so the van gets the care it needs when it is loaded.</p>
-        <p>If the van cannot roll, it may need to be winched onto the vehicle. Knowing this in advance means the right equipment is brought.</p>
+        <p>If the van cannot roll, it may have to be winched on instead. Tell us in advance, so the driver brings the right equipment for the job.</p>
       </Section>
       <Section heading="Electric and hybrid vans">
-        <p>If your van is electric or hybrid, say so when you call. The high-voltage battery needs different handling from a petrol or diesel van, and the driver needs to know before they arrive.</p>
+        <p>Tell us when you call if the van runs on electricity or as a hybrid. Its high-voltage battery is handled differently from a petrol or diesel van, so the driver needs to know before they arrive.</p>
         <p>Tell us the make and model, where the van is, and what has happened to it. We will arrange the recovery from there, and we can take the van to your home or your garage.</p>
+      </Section>
+      <Section heading="When a van needs recovery" tone="grey">
+        <p>A van stops for the same faults that stop a car. The battery goes flat and the van will not start, a tyre goes flat on the road, or the van is damaged in an accident. A dead battery can often be fixed where the van stands, with a <Link href="/services/jump-start/" className="font-semibold text-safety-dark hover:underline">jump start</Link>; a punctured tyre can be swapped for the spare, if the van has one. If the van cannot be driven at all, it is loaded onto a flatbed and taken to your home or your garage — see <Link href="/services/flatbed-wheel-lift-towing/" className="font-semibold text-safety-dark hover:underline">flatbed and wheel-lift towing</Link>.</p>
+        <p>Vans are recovered from the same places as cars: the motorways around Birmingham — the M6, the M5, the M42 and the M54 — the city centre, a side street, a car park, or a driveway at home. If the van is carrying a load, tell us when you call, and whether the load needs to stay with the van. If the van has run out of fuel, <Link href="/services/fuel-delivery/" className="font-semibold text-safety-dark hover:underline">fuel delivery</Link> brings enough fuel to get it to a petrol station. Vans are also covered by <Link href="/services/breakdown-recovery/" className="font-semibold text-safety-dark hover:underline">breakdown recovery</Link> and <Link href="/services/vehicle-transport/" className="font-semibold text-safety-dark hover:underline">vehicle transport</Link>, wherever they are in Birmingham and the towns around it.</p>
       </Section>
       <FaqSection faqs={FAQS} heading="Questions about van recovery" />
       <RelatedLinks heading="Van recovery help" links={RELATED} />

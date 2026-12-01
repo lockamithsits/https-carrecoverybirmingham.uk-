@@ -1,4 +1,5 @@
 import type { Metadata } from "next";
+import Link from "next/link";
 import { PageHero, Section, Steps, FaqSection, CallCta, RelatedLinks } from "@/components/PageSections";
 
 export const metadata: Metadata = {
@@ -82,6 +83,10 @@ export default function Page() {
           </a> 
           and tell us what has happened to it.
         </p>
+      </Section>
+      <Section heading="What we need to move your car" tone="grey">
+        <p>To arrange vehicle transport, we need two addresses: where the car is now, and where it needs to go. Tell us whether the car can roll, whether the steering works, and whether you have the keys. A car that does not run can still be loaded and moved, but the driver needs to know before they arrive, so the right equipment is brought — a car that cannot roll may need to be winched onto the vehicle.</p>
+        <p>Make sure someone is there to meet the car at the drop-off, and that the car can be reached by the transport vehicle at the pick-up. If the car is a scrap car or a non-runner at the end of its life, see <Link href="/services/scrap-non-runner-collection/" className="font-semibold text-safety-dark hover:underline">scrap and non-runner collection</Link> instead. If the car has broken down on the road, it needs <Link href="/services/breakdown-recovery/" className="font-semibold text-safety-dark hover:underline">breakdown recovery</Link>; if it needs a flatbed or a wheel-lift tow, see <Link href="/services/flatbed-wheel-lift-towing/" className="font-semibold text-safety-dark hover:underline">flatbed and wheel-lift towing</Link>. Vans, motorbikes and electric or hybrid vehicles are transported too — tell us what vehicle you have when you call.</p>
       </Section>
       <FaqSection faqs={FAQS} heading="Questions about vehicle transport" />
       <RelatedLinks heading="Related to vehicle transport" links={RELATED} />

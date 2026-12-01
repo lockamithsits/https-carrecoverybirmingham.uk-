@@ -84,6 +84,10 @@ export default function Page() {
           and tell us what has happened to it.
         </p>
       </Section>
+      <Section heading="Flatbed or wheel-lift: which one your car needs" tone="grey">
+        <p>A flatbed is the right choice when the car cannot be driven at all — a car that will not start, a car with damaged wheels, a car that has been in an accident, or a <Link href="/services/scrap-non-runner-collection/" className="font-semibold text-safety-dark hover:underline">non-runner</Link> that needs to be collected. The whole vehicle sits on the back of the truck, so nothing about the car touches the road. Electric and hybrid vehicles are usually carried on a flatbed too, and so are <Link href="/motorcycle-and-4x4-recovery/" className="font-semibold text-safety-dark hover:underline">motorbikes</Link>, which are loaded upright.</p>
+        <p>A wheel-lift suits a car that can still roll on two wheels — for example, a car with a fault that stops the engine but leaves the wheels free. When you call, tell us what happened to the car, whether it can roll, and whether the wheels and the steering still work. That tells us which towing method fits it. If the car needs to be moved but cannot be driven to its destination, <Link href="/services/vehicle-transport/" className="font-semibold text-safety-dark hover:underline">vehicle transport</Link> covers the same kind of move for a car with no MOT, a car that has just been bought, or a project car that is not on the road yet.</p>
+      </Section>
       <FaqSection faqs={FAQS} heading="Questions about flatbed and wheel-lift towing" />
       <RelatedLinks heading="Related to flatbed and wheel-lift towing" links={RELATED} />
       <CallCta heading="Need flatbed and wheel-lift towing now?" text="Call us now for flatbed and wheel-lift towing in Birmingham. We are open 24 hours a day, every day." />

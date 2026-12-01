@@ -1,4 +1,5 @@
 import type { Metadata } from "next";
+import Link from "next/link";
 import { PageHero, Section, FaqSection, CallCta, RelatedLinks } from "@/components/PageSections";
 
 export const metadata: Metadata = {
@@ -53,6 +54,10 @@ export default function Page() {
           </a>
           .
         </p>
+      </Section>
+      <Section heading="Car recovery services in Sutton Coldfield" tone="grey">
+        <p>Breakdown recovery in Sutton Coldfield covers cars that have stopped in the town centre, in Four Oaks, or on the A5127 Lichfield Road and the A453 towards the M42. If your car is in Sutton Park, tell us which car park or road it is on — the park has roads and car parks running through it, and the driver needs to know exactly where to find the car.</p>
+        <p>If the car will not start, a <Link href="/services/jump-start/" className="font-semibold text-safety-dark hover:underline">jump start</Link> may get it going again; a flat tyre can be swapped for the spare with a <Link href="/services/tyre-change/" className="font-semibold text-safety-dark hover:underline">tyre change</Link>, if the car carries one. When the car cannot be driven at all — it will not start, the wheels are damaged, or it has been in an accident — it goes onto a <Link href="/services/flatbed-wheel-lift-towing/" className="font-semibold text-safety-dark hover:underline">flatbed or a wheel-lift tow</Link> and is taken to your home or your garage. Motorbikes and 4x4s are recovered too — see <Link href="/motorcycle-and-4x4-recovery/" className="font-semibold text-safety-dark hover:underline">motorcycle and 4x4 recovery</Link>.</p>
       </Section>
       <FaqSection faqs={FAQS} heading="Questions about car recovery in Sutton Coldfield" />
       <RelatedLinks heading="More car recovery near Sutton Coldfield" links={RELATED} />

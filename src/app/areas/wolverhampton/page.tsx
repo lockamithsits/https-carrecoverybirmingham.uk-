@@ -1,4 +1,5 @@
 import type { Metadata } from "next";
+import Link from "next/link";
 import { PageHero, Section, FaqSection, CallCta, RelatedLinks } from "@/components/PageSections";
 
 export const metadata: Metadata = {
@@ -54,6 +55,10 @@ export default function Page() {
           </a>
           .
         </p>
+      </Section>
+      <Section heading="Car recovery services in Wolverhampton" tone="grey">
+        <p>Breakdown recovery in Wolverhampton covers cars that have stopped in the city centre, on the A41 or the A449 through the city, or in the side streets around Molineux Stadium and the railway station. If your car is on the M6, <Link href="/services/motorway-recovery/" className="font-semibold text-safety-dark hover:underline">motorway recovery</Link> applies — the M6 runs past Wolverhampton at junctions 10, 10a and 11, and the M54 starts near the city at junction 10a. Tell us the motorway, the junction number and the direction you are travelling in.</p>
+        <p>A <Link href="/services/flatbed-wheel-lift-towing/" className="font-semibold text-safety-dark hover:underline">recovery truck</Link> can be sent to any street or car park in the city — tell us where the car is and whether it can roll. If the car needs to be moved but cannot be driven, <Link href="/services/vehicle-transport/" className="font-semibold text-safety-dark hover:underline">vehicle transport</Link> moves it to a garage or your home. Vans, motorbikes and electric or hybrid vehicles are covered too.</p>
       </Section>
       <FaqSection faqs={FAQS} heading="Questions about car recovery in Wolverhampton" />
       <RelatedLinks heading="More car recovery near Wolverhampton" links={RELATED} />

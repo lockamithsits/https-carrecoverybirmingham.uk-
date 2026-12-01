@@ -1,4 +1,5 @@
 import type { Metadata } from "next";
+import Link from "next/link";
 import { PageHero, Section, Steps, FaqSection, CallCta, RelatedLinks } from "@/components/PageSections";
 
 export const metadata: Metadata = {
@@ -80,6 +81,10 @@ export default function Page() {
           </a> 
           and tell us what has happened to it.
         </p>
+      </Section>
+      <Section heading="Running out of fuel vs putting in the wrong fuel" tone="grey">
+        <p>Running out of fuel and putting in the wrong fuel are two different problems, and they need different help. If the tank is simply empty, fuel delivery brings enough petrol or diesel to your car to get it to the nearest petrol station. Tell us where the car is and whether it takes petrol or diesel, and we will arrange it.</p>
+        <p>If you put petrol in a diesel car, or diesel in a petrol car, do not start the engine — and switch it off if it is running. The wrong fuel can damage the engine once it is drawn through, so the car needs recovery to a garage, where the tank can be drained and the car checked before it is driven again. Our guide on <Link href="/petrol-in-a-diesel-car/" className="font-semibold text-safety-dark hover:underline">petrol in a diesel car</Link> explains what to do in each case. When you call, tell us what fuel went in and whether the engine was started, and we will arrange the recovery from there.</p>
       </Section>
       <FaqSection faqs={FAQS} heading="Questions about fuel delivery" />
       <RelatedLinks heading="Related to fuel delivery" links={RELATED} />

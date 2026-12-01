@@ -1,4 +1,5 @@
 import type { Metadata } from "next";
+import Link from "next/link";
 import { PageHero, Section, FaqSection, CallCta, RelatedLinks } from "@/components/PageSections";
 
 export const metadata: Metadata = {
@@ -53,6 +54,10 @@ export default function Page() {
           </a>
           .
         </p>
+      </Section>
+      <Section heading="Car recovery services in West Bromwich" tone="grey">
+        <p>Breakdown recovery in West Bromwich covers cars that have stopped in the town centre, on the High Street, or on the A41 through the town towards Birmingham and Wolverhampton. If your car is on the M5, <Link href="/services/motorway-recovery/" className="font-semibold text-safety-dark hover:underline">motorway recovery</Link> applies — the M5 runs past West Bromwich at junction 1. Tell us the junction number and the direction you are travelling in.</p>
+        <p>If you are locked out of your car near The Hawthorns or in the town centre, <Link href="/services/lockout/" className="font-semibold text-safety-dark hover:underline">lockout help</Link> gets you back in. If the car is a scrap car or a non-runner — a car that will not start, a car with a failed MOT, or a car that has stood for so long it will not start — <Link href="/services/scrap-non-runner-collection/" className="font-semibold text-safety-dark hover:underline">scrap and non-runner collection</Link> takes it away. If the car cannot be driven at all, it goes onto the flatbed for the trip to your home or your garage.</p>
       </Section>
       <FaqSection faqs={FAQS} heading="Questions about car recovery in West Bromwich" />
       <RelatedLinks heading="More car recovery near West Bromwich" links={RELATED} />

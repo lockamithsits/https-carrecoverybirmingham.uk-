@@ -1,4 +1,5 @@
 import type { Metadata } from "next";
+import Link from "next/link";
 import { PageHero, Section, Steps, FaqSection, CallCta, RelatedLinks } from "@/components/PageSections";
 
 export const metadata: Metadata = {
@@ -79,6 +80,10 @@ export default function Page() {
           </a> 
           and tell us what has happened to it.
         </p>
+      </Section>
+      <Section heading="Before the collection" tone="grey">
+        <p>Before the collection, make sure the car can be reached by the collection truck — clear the way to it if it is parked behind another car or behind a gate. Take your personal belongings out of the car, including bags and documents, and check the boot and the glovebox. If you have the keys, have them ready; if the keys are missing, tell us when you call, so we know how the car can be loaded.</p>
+        <p>Someone needs to be there to meet us when the car is collected, so we can agree the collection and confirm where the car is going. A car that cannot roll may need to be winched onto the vehicle, so tell us whether it rolls when you call. If the car is not a scrap car but needs to be moved because it cannot be driven — a car with no MOT, a car that has just been bought, or a project car — see <Link href="/services/vehicle-transport/" className="font-semibold text-safety-dark hover:underline">vehicle transport</Link> instead. A car that has broken down on the road needs <Link href="/services/breakdown-recovery/" className="font-semibold text-safety-dark hover:underline">breakdown recovery</Link>.</p>
       </Section>
       <FaqSection faqs={FAQS} heading="Questions about scrap and non-runner collection" />
       <RelatedLinks heading="Related to scrap and non-runner collection" links={RELATED} />

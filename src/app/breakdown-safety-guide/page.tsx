@@ -70,6 +70,10 @@ export default function Page() {
           .
         </p>
       </Section>
+      <Section heading="If you break down at night" tone="grey">
+        <p>At night, the same rules apply — but visibility is worse, so be extra careful. Switch on your hazard lights as soon as you stop, and keep them on. On a motorway, get out on the left-hand side and stand behind the barrier, away from the traffic. On a city street, stay inside the car with your seat belt on if it is safer than getting out. Keep your phone charged and with you, so we can reach you and you can reach us.</p>
+        <p>Keep children and pets with you at all times. Do not let children wander near the road, and do not stand in front of the car or on the carriageway. If you feel unsafe at any point — on a motorway, on a quiet road, or anywhere else — move away from the road and call us from there. If anyone is hurt or you are in danger, call 999 first. We are open 24 hours a day, every day, so a breakdown at 3am is handled the same way as a breakdown at 3pm.</p>
+      </Section>
       <FaqSection faqs={FAQS} heading="Questions about breaking down" />
       <RelatedLinks heading="More breakdown help" links={RELATED} />
       <CallCta heading="Need recovery right now?" text="Call us now for help. We are open 24 hours a day, every day." />

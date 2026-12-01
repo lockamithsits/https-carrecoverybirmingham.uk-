@@ -142,6 +142,76 @@ export default function Home() {
         </div>
       </section>
 
+      {/* Vehicles we recover */}
+      <section className="bg-slate-50">
+        <div className="mx-auto max-w-5xl px-4 py-14 sm:px-6">
+          <h2 className="text-2xl font-bold text-slate-900 sm:text-3xl">
+            Vehicles we recover in Birmingham
+          </h2>
+          <p className="mt-6 leading-relaxed text-slate-700">
+            We recover cars of every size, from a small hatchback to a large family car. Tell us
+            the make, the model and the colour when you call, so the driver can find your car
+            when they arrive.
+          </p>
+          <p className="mt-4 leading-relaxed text-slate-700">
+            <Link
+              href="/van-recovery-birmingham/"
+              className="font-semibold text-safety-dark hover:underline"
+            >
+              Van recovery
+            </Link>{" "}
+            covers vans that will not start, vans with a flat battery or a flat tyre, and vans
+            that have been in an accident — including vans carrying a load.{" "}
+            <Link
+              href="/motorcycle-and-4x4-recovery/"
+              className="font-semibold text-safety-dark hover:underline"
+            >
+              Motorbike and 4x4 recovery
+            </Link>{" "}
+            covers motorbikes, which are loaded upright and never ridden onto the recovery
+            vehicle, and 4x4s, which are heavier and taller than a car and may be stuck off
+            the road. Electric and hybrid vehicles are recovered too — tell us it is electric
+            or hybrid when you call, because the high-voltage battery needs different
+            handling from a petrol or diesel car.
+          </p>
+        </div>
+      </section>
+
+      {/* Where we recover */}
+      <section className="bg-white">
+        <div className="mx-auto max-w-5xl px-4 py-14 sm:px-6">
+          <h2 className="text-2xl font-bold text-slate-900 sm:text-3xl">
+            Where we recover in Birmingham
+          </h2>
+          <p className="mt-6 leading-relaxed text-slate-700">
+            On the motorways around Birmingham — the M6, the M5, the M42 and the M54 — we
+            arrange{" "}
+            <Link
+              href="/services/motorway-recovery/"
+              className="font-semibold text-safety-dark hover:underline"
+            >
+              motorway recovery
+            </Link>
+            . Tell us which motorway you are on, the direction you are travelling and the
+            nearest junction number. On a smart motorway, use an emergency area if you can
+            reach one, then get out on the left-hand side and wait behind the barrier.
+          </p>
+          <p className="mt-4 leading-relaxed text-slate-700">
+            In the city, we recover cars from the city centre, a side street, a car park, a
+            petrol station or a driveway at home. Tell us the street, the car park or the
+            nearest landmark when you call. We also arrange recovery in the{" "}
+            <Link
+              href="/areas-we-cover/"
+              className="font-semibold text-safety-dark hover:underline"
+            >
+              towns around Birmingham
+            </Link>{" "}
+            — Solihull, Sutton Coldfield, Edgbaston, Erdington, Handsworth, Smethwick,
+            Dudley, Walsall, Wolverhampton and West Bromwich — day and night, every day.
+          </p>
+        </div>
+      </section>
+
       {/* What happens when you call */}
       <section className="bg-white">
         <div className="mx-auto max-w-5xl px-4 py-14 sm:px-6">

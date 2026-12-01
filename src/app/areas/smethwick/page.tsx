@@ -1,4 +1,5 @@
 import type { Metadata } from "next";
+import Link from "next/link";
 import { PageHero, Section, FaqSection, CallCta, RelatedLinks } from "@/components/PageSections";
 
 export const metadata: Metadata = {
@@ -53,6 +54,10 @@ export default function Page() {
           </a>
           .
         </p>
+      </Section>
+      <Section heading="Car recovery services in Smethwick" tone="grey">
+        <p>Breakdown recovery in Smethwick covers cars that have stopped on the High Street, on the A457 Dudley Road towards Birmingham city centre, or in the side streets around Galton Bridge and the station. If your car is on the M5, <Link href="/services/motorway-recovery/" className="font-semibold text-safety-dark hover:underline">motorway recovery</Link> applies — the M5 runs past Smethwick at junction 1. Tell us the junction number and the direction you are travelling in.</p>
+        <p>If the tank is empty, <Link href="/services/fuel-delivery/" className="font-semibold text-safety-dark hover:underline">fuel delivery</Link> brings enough fuel to get the car to a petrol station; if the battery is flat, a <Link href="/services/jump-start/" className="font-semibold text-safety-dark hover:underline">jump start</Link> may get it going. A car that cannot be driven at all is loaded onto a <Link href="/services/flatbed-wheel-lift-towing/" className="font-semibold text-safety-dark hover:underline">flatbed or towed with a wheel-lift</Link> and taken to your home or your garage. Vans, motorbikes and electric or hybrid vehicles are covered too.</p>
       </Section>
       <FaqSection faqs={FAQS} heading="Questions about car recovery in Smethwick" />
       <RelatedLinks heading="More car recovery near Smethwick" links={RELATED} />

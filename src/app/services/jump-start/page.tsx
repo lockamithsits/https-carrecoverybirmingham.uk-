@@ -1,4 +1,5 @@
 import type { Metadata } from "next";
+import Link from "next/link";
 import { PageHero, Section, Steps, FaqSection, CallCta, RelatedLinks } from "@/components/PageSections";
 
 export const metadata: Metadata = {
@@ -80,6 +81,10 @@ export default function Page() {
           </a> 
           and tell us what has happened to it.
         </p>
+      </Section>
+      <Section heading="Why a battery goes flat" tone="grey">
+        <p>A battery goes flat for a few ordinary reasons. The car has been left standing and the battery has drained on its own. The lights were left on, or a door was left open, and the battery ran down overnight. Cold weather weakens an old battery, so a car that started fine in summer may not start on a cold morning. And a battery that has reached the end of its life will not hold a charge, however many times it is jump started.</p>
+        <p>Sometimes the battery is not the fault at all — the starter motor or the alternator may be the problem. If the car clicks but will not start, the battery is the usual cause. If the car starts and then stops again, or the battery warning light stays on, tell us when you call. Our guide on <Link href="/how-to-jump-start-a-car/" className="font-semibold text-safety-dark hover:underline">how to jump start a car</Link> explains the steps, when it is safe to do it yourself, and when to call us instead. If a jump start does not fix it, we arrange <Link href="/services/breakdown-recovery/" className="font-semibold text-safety-dark hover:underline">breakdown recovery</Link> and take the car to your home or your garage.</p>
       </Section>
       <FaqSection faqs={FAQS} heading="Questions about jump start" />
       <RelatedLinks heading="Related to jump start" links={RELATED} />
