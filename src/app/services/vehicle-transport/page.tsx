@@ -13,6 +13,8 @@ const FAQS = [
     { question: "Can you collect a car I have just bought?", answer: "Yes. Tell us where the car is and where it needs to go, and we will arrange the transport." },
     { question: "Does the car need to run for transport?", answer: "No. A car that does not run can still be loaded and moved. Tell us it does not run when you call." },
     { question: "Can vehicle transport be arranged on a weekend?", answer: "Yes. Transport is arranged by phone every day of the week. Call 07725 943641 and tell us where the car is and where it needs to go." },
+    { question: "What is vehicle recovery in Birmingham?", answer: "Vehicle recovery is moving a vehicle that cannot be driven — after a breakdown, an accident, or because it has no MOT — to the place you agree with us on the phone. Call 07725 943641 and tell us where the vehicle is." },
+    { question: "Can you transport a van as well as a car?", answer: "Yes. We transport vans as well as cars, motorbikes and electric or hybrid vehicles. Tell us what vehicle you have when you call 07725 943641." },
 ];
 
 const breadcrumbJsonLd = {
@@ -43,13 +45,14 @@ const serviceJsonLd = {
 const STEPS: [string, string][] = [
     ["Call with the two addresses", "Ring 07725 943641 and tell us where the car is in Birmingham and where it needs to go."],
     ["We agree the transport plan", "We confirm the plan with you on the phone, including where the car will be picked up and dropped off."],
-    ["Your car is moved", "Your car is loaded and moved to the place you agreed with us. Make sure someone is there to meet it."],
+    ["Your car reaches its destination", "Your car is loaded and moved to the place you agreed with us. Make sure someone is there to meet it."],
 ];
 
 const RELATED = [
     { href: "/services/scrap-non-runner-collection/", label: "Scrap and Non-Runner Collection" },
     { href: "/services/breakdown-recovery/", label: "Breakdown Recovery" },
     { href: "/services/flatbed-wheel-lift-towing/", label: "Flatbed and Wheel-Lift Towing" },
+    { href: "/van-recovery-birmingham/", label: "Van Recovery" },
     { href: "/areas-we-cover/", label: "Car recovery in your area" },
 ];
 
@@ -70,7 +73,7 @@ export default function Page() {
         <p>When you call, tell us where the car is now, where it needs to go, and whether it can roll. That tells us how to load it and what kind of transport it needs.</p>
       </Section>
       <Steps heading="How vehicle transport works" steps={STEPS} />
-      <Section heading="Vehicles we recover" tone="grey">
+      <Section heading="Vehicles we transport" tone="grey">
         <p>We transport cars, vans and motorbikes, including electric and hybrid vehicles, to garages and other places in Birmingham. Tell us where the vehicle needs to go when you call.</p>
         <p>
           If your vehicle needs vehicle transport in Birmingham, call 
@@ -81,7 +84,7 @@ export default function Page() {
         </p>
       </Section>
       <FaqSection faqs={FAQS} heading="Questions about vehicle transport" />
-      <RelatedLinks heading="Related car recovery services" links={RELATED} />
+      <RelatedLinks heading="Related to vehicle transport" links={RELATED} />
       <CallCta heading="Need vehicle transport now?" text="Call us now for vehicle transport in Birmingham. We are open 24 hours a day, every day." />
     </>
   );

@@ -59,7 +59,7 @@ export default function Page() {
         <p>Call 07725 943641 and tell us the car will not start after a jump start. We will arrange recovery for you, and we can take the car to your home or your garage.</p>
       </Section>
       <FaqSection faqs={FAQS} heading="Questions about jump starting a car" />
-      <RelatedLinks heading="Recovery help" links={RELATED} />
+      <RelatedLinks heading="More jump-start help" links={RELATED} />
       <CallCta heading="Flat battery now?" text="Call us now for jump start help in Birmingham. We are open 24 hours a day, every day." />
     </>
   );

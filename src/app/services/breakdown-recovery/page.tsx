@@ -1,4 +1,5 @@
 import type { Metadata } from "next";
+import Link from "next/link";
 import { PageHero, Section, Steps, FaqSection, CallCta, RelatedLinks } from "@/components/PageSections";
 
 export const metadata: Metadata = {
@@ -13,6 +14,8 @@ const FAQS = [
     { question: "Do I need to stay with my car while I wait?", answer: "Stay somewhere safe near your car if you can, and keep your phone with you. If you feel unsafe, move away from the road and call us from there." },
     { question: "Can you recover my car from a car park?", answer: "Yes. If your car cannot be driven, call us and tell us where it is. We will arrange the recovery from there." },
     { question: "What details do I need when I call?", answer: "Your location in Birmingham and a short description of what happened to your car. That is enough for us to arrange your recovery." },
+    { question: "What does car recovery breakdown mean?", answer: "Car recovery breakdown means a car has broken down and cannot be driven, so recovery moves it. Call 07725 943641, tell us where the car is and what has happened, and we will arrange the recovery." },
+    { question: "My car is stuck after breaking down. Can you recover it?", answer: "Yes. Tell us where the car is, whether it can roll, and what has happened to it. Call 07725 943641 and we will arrange the recovery from there." },
 ];
 
 const breadcrumbJsonLd = {
@@ -43,7 +46,7 @@ const serviceJsonLd = {
 const STEPS: [string, string][] = [
     ["Phone us first", "Ring 07725 943641 and tell us where your car is in Birmingham and what went wrong with it."],
     ["We plan the recovery", "We work out the right recovery for your car and where it is, then confirm the plan with you on the phone."],
-    ["Your car is moved", "Your car is recovered to the place you agreed with us. Stay in a safe spot and keep your phone with you."],
+    ["Your car is recovered", "Your car is recovered to the place you agreed with us. Stay in a safe spot and keep your phone with you."],
 ];
 
 const RELATED = [
@@ -70,8 +73,8 @@ export default function Page() {
         <p>You do not need to work out what is wrong with the car before you ring. Tell us where the car is, what you noticed, and whether it will start. That is enough for us to arrange the right recovery for the car and the place it is in.</p>
       </Section>
       <Steps heading="How breakdown recovery works" steps={STEPS} />
-      <Section heading="Vehicles we recover" tone="grey">
-        <p>A car that has broken down, a van that will not start, a motorbike that has stopped, or an electric or hybrid vehicle with a fault — we recover all of them in Birmingham.</p>
+      <Section heading="Vehicles breakdown recovery covers" tone="grey">
+        <p>A car that has broken down, a <Link href="/van-recovery-birmingham/" className="font-semibold text-safety-dark hover:underline">van that will not start</Link>, a motorbike that has stopped, or an electric or hybrid vehicle with a fault — we recover all of them in Birmingham.</p>
         <p>
           If your vehicle needs breakdown recovery in Birmingham, call 
           <a href="tel:+447725943641" className="font-semibold text-safety-dark hover:underline">
@@ -80,8 +83,12 @@ export default function Page() {
           and tell us what has happened to it.
         </p>
       </Section>
+      <Section heading="If your car is stuck in Birmingham">
+        <p>A car can get stuck after a breakdown in more ways than a flat battery: a wheel that will not turn, a car that has rolled onto a soft verge, or a car that will not move at all. Tell us what the car is doing — or not doing — when you call, and whether it can roll. That tells us how to load it.</p>
+        <p>Stay somewhere safe while you wait, and keep your phone with you. If the car is on a busy road, move away from the traffic before you call.</p>
+      </Section>
       <FaqSection faqs={FAQS} heading="Questions about breakdown recovery" />
-      <RelatedLinks heading="Related car recovery services" links={RELATED} />
+      <RelatedLinks heading="Related to breakdown recovery" links={RELATED} />
       <CallCta heading="Need breakdown recovery now?" text="Call us now for breakdown recovery in Birmingham. We are open 24 hours a day, every day." />
     </>
   );

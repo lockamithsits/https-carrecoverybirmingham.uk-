@@ -13,6 +13,7 @@ const FAQS = [
     { question: "Can you recover my car from the NEC?", answer: "Yes. The National Exhibition Centre is near junction 6 of the M42 in Solihull. Call us and tell us which car park your car is in." },
     { question: "Do you cover Solihull town centre?", answer: "Yes. Give us the street or car park when you call and we will arrange your recovery from there." },
     { question: "Can you recover my car from Solihull late at night?", answer: "Yes. The phone is answered through the night. Ring 07725 943641 whenever your car stops in Solihull." },
+    { question: "Can you recover my car in Solihull?", answer: "Yes. Tell us where in Solihull your car is — the town centre, a side street or near the M42 — and we will arrange your recovery." },
 ];
 
 const breadcrumbJsonLd = {
@@ -55,7 +56,7 @@ export default function Page() {
         </p>
       </Section>
       <FaqSection faqs={FAQS} heading="Questions about car recovery in Solihull" />
-      <RelatedLinks heading="More car recovery near Birmingham" links={RELATED} />
+      <RelatedLinks heading="More car recovery near Solihull" links={RELATED} />
       <CallCta heading="Broken down in Solihull?" text="Call us now for car recovery in Solihull. We are open 24 hours a day, every day." />
     </>
   );

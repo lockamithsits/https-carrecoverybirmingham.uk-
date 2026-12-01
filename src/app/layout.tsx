@@ -96,10 +96,19 @@ const jsonLd = {
       closes: "23:59",
     },
   ],
-  areaServed: {
-    "@type": "City",
-    name: "Birmingham",
-  },
+  areaServed: [
+    { "@type": "City", name: "Birmingham" },
+    { "@type": "City", name: "Solihull" },
+    { "@type": "City", name: "Sutton Coldfield" },
+    { "@type": "City", name: "Edgbaston" },
+    { "@type": "City", name: "Erdington" },
+    { "@type": "City", name: "Handsworth" },
+    { "@type": "City", name: "Smethwick" },
+    { "@type": "City", name: "Dudley" },
+    { "@type": "City", name: "Walsall" },
+    { "@type": "City", name: "Wolverhampton" },
+    { "@type": "City", name: "West Bromwich" },
+  ],
 };
 
 export default function RootLayout({ children }: LayoutProps<"/">) {

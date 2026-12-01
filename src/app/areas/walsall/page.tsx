@@ -13,6 +13,8 @@ const FAQS = [
     { question: "Can you recover my car from near the M6 in Walsall?", answer: "Yes. The M6 runs past Walsall at junctions 7 and 9. Give us a ring on 07725 943641 with the junction number and the direction you are travelling in." },
     { question: "Can you recover my car from the A34 in Walsall?", answer: "Yes. The A34 runs from Birmingham through Walsall. Tell us where on the A34 your car is and we will arrange your recovery." },
     { question: "Can you recover a car in Walsall early in the morning?", answer: "Yes. Call 07725 943641 at any hour — early morning, late at night, or any time in between." },
+    { question: "Do you offer breakdown recovery in Walsall?", answer: "Yes. Breakdown recovery in Walsall is arranged by phone, 24 hours a day. Call 07725 943641 and tell us where your car is." },
+    { question: "Can you recover my car in Walsall?", answer: "Yes. Tell us where in Walsall your car is — the town centre, a side street or near the M6 — and we will arrange your recovery." },
 ];
 
 const breadcrumbJsonLd = {
@@ -54,8 +56,12 @@ export default function Page() {
           .
         </p>
       </Section>
+      <Section heading="Breakdown recovery and car recovery in Walsall">
+        <p>Breakdown recovery in Walsall covers cars that have stopped and cannot be driven — on the M6, the A34, or a street in the town centre. Car recovery in Walsall is arranged the same way: one call on 07725 943641, day or night.</p>
+        <p>Tell us where the car is and what has happened to it, and we will arrange the recovery from there.</p>
+      </Section>
       <FaqSection faqs={FAQS} heading="Questions about car recovery in Walsall" />
-      <RelatedLinks heading="More car recovery near Birmingham" links={RELATED} />
+      <RelatedLinks heading="More car recovery near Walsall" links={RELATED} />
       <CallCta heading="Broken down in Walsall?" text="Call us now for car recovery in Walsall. We are open 24 hours a day, every day." />
     </>
   );

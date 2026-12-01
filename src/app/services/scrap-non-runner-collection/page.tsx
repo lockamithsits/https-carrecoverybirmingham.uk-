@@ -70,7 +70,7 @@ export default function Page() {
         <p>When you call, tell us where the car is, whether it rolls, and whether the keys are with it. That tells us how to load it and what needs to happen at the collection.</p>
       </Section>
       <Steps heading="How collection works" steps={STEPS} />
-      <Section heading="Vehicles we recover" tone="grey">
+      <Section heading="Vehicles we collect" tone="grey">
         <p>We collect scrap and non-runner cars and vans, motorbikes, and electric or hybrid vehicles from anywhere in Birmingham.</p>
         <p>
           If your vehicle needs scrap and non-runner collection in Birmingham, call 
@@ -81,7 +81,7 @@ export default function Page() {
         </p>
       </Section>
       <FaqSection faqs={FAQS} heading="Questions about scrap and non-runner collection" />
-      <RelatedLinks heading="Related car recovery services" links={RELATED} />
+      <RelatedLinks heading="Related to scrap and non-runner collection" links={RELATED} />
       <CallCta heading="Need scrap and non-runner collection now?" text="Call us now for scrap and non-runner collection in Birmingham. We are open 24 hours a day, every day." />
     </>
   );

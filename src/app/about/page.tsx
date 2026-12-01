@@ -30,8 +30,10 @@ export default function About() {
           to set up. One call is all it takes.
         </p>
         <p>
-          We operate in Birmingham. When you call, tell us where you are in the city and
-          what has happened to your car.
+          We operate in Birmingham and the towns around it — Solihull, Sutton Coldfield,
+          Edgbaston, Erdington, Handsworth, Smethwick, Dudley, Walsall, Wolverhampton and
+          West Bromwich. When you call, tell us where you are and what has happened to
+          your car.
         </p>
       </div>
       <p className="mt-10">

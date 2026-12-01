@@ -52,7 +52,7 @@ export default function Contact() {
         </div>
       </div>
       <div className="mt-8 max-w-3xl space-y-5 leading-relaxed text-slate-700">
-        <h2 className="text-xl font-bold text-slate-900">Have these details ready</h2>
+        <h2 className="text-xl font-bold text-slate-900">Have these details ready when you call</h2>
         <ul className="list-disc space-y-2 pl-5">
           <li><strong>Where you are</strong> — the street, the car park, or the nearest landmark.</li>
           <li><strong>Your car</strong> — the make, the model, and the colour.</li>
@@ -63,6 +63,11 @@ export default function Contact() {
           We do not publish a street address. When you call, tell us where you are in
           Birmingham and what has happened to your car, and we will arrange your car
           recovery.
+        </p>
+        <p>
+          We arrange recovery in Birmingham, Solihull, Sutton Coldfield, Edgbaston,
+          Erdington, Handsworth, Smethwick, Dudley, Walsall, Wolverhampton and West
+          Bromwich.
         </p>
       </div>
     </div>

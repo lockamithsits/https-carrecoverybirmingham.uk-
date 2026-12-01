@@ -47,7 +47,7 @@ export default function Privacy() {
           personal information we hold about you, to ask us to correct it, and to ask us
           to delete it. To make a request, call us on {SITE.phoneDisplay}.
         </p>
-        <h2 className="text-xl font-bold text-slate-900">Contact</h2>
+        <h2 className="text-xl font-bold text-slate-900">Contact us about this policy</h2>
         <p>
           If you have any questions about this policy, call Car Recovery Birmingham on{" "}
           {SITE.phoneDisplay}.

@@ -52,7 +52,7 @@ export default function Page() {
         <p>Tell us the make and model, where the car is, and what has happened to it. We will arrange the recovery from there, and we can take the car to your home or your garage.</p>
       </Section>
       <FaqSection faqs={FAQS} heading="Questions about motorcycle and 4x4 recovery" />
-      <RelatedLinks heading="Recovery help" links={RELATED} />
+      <RelatedLinks heading="Motorcycle and 4x4 recovery help" links={RELATED} />
       <CallCta heading="Motorbike or 4x4 broken down?" text="Call us now for recovery in Birmingham. We are open 24 hours a day, every day." />
     </>
   );

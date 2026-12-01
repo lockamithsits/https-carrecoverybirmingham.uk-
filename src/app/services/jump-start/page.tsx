@@ -50,6 +50,7 @@ const RELATED = [
     { href: "/services/tyre-change/", label: "Tyre Change" },
     { href: "/services/fuel-delivery/", label: "Fuel Delivery" },
     { href: "/services/lockout/", label: "Vehicle Lockout" },
+    { href: "/how-to-jump-start-a-car/", label: "How to Jump Start a Car" },
     { href: "/areas-we-cover/", label: "Car recovery in your area" },
 ];
 
@@ -70,7 +71,7 @@ export default function Page() {
         <p>A jump start gets the car going, but it does not fix a battery that is worn out or a charging fault. If the car will not start again after a jump start, or the battery warning light stays on, tell us and we will arrange recovery instead.</p>
       </Section>
       <Steps heading="How a jump start works" steps={STEPS} />
-      <Section heading="Vehicles we recover" tone="grey">
+      <Section heading="Vehicles we jump start" tone="grey">
         <p>We jump start cars, vans and motorbikes, and we can help with electric and hybrid vehicles too. Tell us the make and model when you call, so the right equipment is brought.</p>
         <p>
           If your vehicle needs jump start in Birmingham, call 
@@ -81,7 +82,7 @@ export default function Page() {
         </p>
       </Section>
       <FaqSection faqs={FAQS} heading="Questions about jump start" />
-      <RelatedLinks heading="Related car recovery services" links={RELATED} />
+      <RelatedLinks heading="Related to jump start" links={RELATED} />
       <CallCta heading="Need jump start now?" text="Call us now for jump start in Birmingham. We are open 24 hours a day, every day." />
     </>
   );

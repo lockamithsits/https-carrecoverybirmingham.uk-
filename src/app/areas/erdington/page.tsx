@@ -55,7 +55,7 @@ export default function Page() {
         </p>
       </Section>
       <FaqSection faqs={FAQS} heading="Questions about car recovery in Erdington" />
-      <RelatedLinks heading="More car recovery near Birmingham" links={RELATED} />
+      <RelatedLinks heading="More car recovery near Erdington" links={RELATED} />
       <CallCta heading="Broken down in Erdington?" text="Call us now for car recovery in Erdington. We are open 24 hours a day, every day." />
     </>
   );

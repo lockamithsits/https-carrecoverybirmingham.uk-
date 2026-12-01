@@ -3,7 +3,7 @@ import type { MetadataRoute } from "next";
 export const dynamic = "force-static";
 
 const BASE = "https://carrecoverybirmingham.uk";
-const LAST_MODIFIED = new Date("2026-11-26");
+const LAST_MODIFIED = new Date("2026-11-30");
 
 export default function sitemap(): MetadataRoute.Sitemap {
   return [
@@ -40,5 +40,6 @@ export default function sitemap(): MetadataRoute.Sitemap {
     { url: `${BASE}/petrol-in-a-diesel-car/`, lastModified: LAST_MODIFIED, changeFrequency: "monthly", priority: 0.8 },
     { url: `${BASE}/how-to-prepare-for-safe-recovery/`, lastModified: LAST_MODIFIED, changeFrequency: "monthly", priority: 0.8 },
     { url: `${BASE}/motorcycle-and-4x4-recovery/`, lastModified: LAST_MODIFIED, changeFrequency: "monthly", priority: 0.8 },
+    { url: `${BASE}/van-recovery-birmingham/`, lastModified: LAST_MODIFIED, changeFrequency: "monthly", priority: 0.8 },
   ];
 }

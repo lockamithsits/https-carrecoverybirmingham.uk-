@@ -44,7 +44,7 @@ export default function Terms() {
         <p>
           These terms are governed by the laws of England and Wales.
         </p>
-        <h2 className="text-xl font-bold text-slate-900">Contact</h2>
+        <h2 className="text-xl font-bold text-slate-900">Contact us about these terms</h2>
         <p>
           If you have any questions about these terms, call Car Recovery Birmingham on{" "}
           {SITE.phoneDisplay}.

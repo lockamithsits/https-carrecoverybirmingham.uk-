@@ -71,8 +71,8 @@ export default function Page() {
         </p>
       </Section>
       <FaqSection faqs={FAQS} heading="Questions about breaking down" />
-      <RelatedLinks heading="Recovery help" links={RELATED} />
-      <CallCta heading="Broken down now?" text="Call us now for help. We are open 24 hours a day, every day." />
+      <RelatedLinks heading="More breakdown help" links={RELATED} />
+      <CallCta heading="Need recovery right now?" text="Call us now for help. We are open 24 hours a day, every day." />
     </>
   );
 }

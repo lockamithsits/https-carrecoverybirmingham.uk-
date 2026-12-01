@@ -70,7 +70,7 @@ export default function Page() {
         <p>On a smart motorway, use an emergency area if you can reach one. If you cannot, stop on the hard shoulder where there is one, switch on your hazard lights, and get out of the car on the left-hand side. Stand behind the barrier and call us from there.</p>
       </Section>
       <Steps heading="How motorway recovery works" steps={STEPS} />
-      <Section heading="Vehicles we recover" tone="grey">
+      <Section heading="Vehicles we recover from the motorway" tone="grey">
         <p>From the M6, M5 and M42 around Birmingham we recover cars and vans, motorbikes, and electric or hybrid vehicles.</p>
         <p>
           If your vehicle needs motorway recovery in Birmingham, call 
@@ -81,7 +81,7 @@ export default function Page() {
         </p>
       </Section>
       <FaqSection faqs={FAQS} heading="Questions about motorway recovery" />
-      <RelatedLinks heading="Related car recovery services" links={RELATED} />
+      <RelatedLinks heading="Related to motorway recovery" links={RELATED} />
       <CallCta heading="Need motorway recovery now?" text="Call us now for motorway recovery in Birmingham. We are open 24 hours a day, every day." />
     </>
   );

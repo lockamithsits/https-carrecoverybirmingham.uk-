@@ -13,6 +13,7 @@ const FAQS = [
     { question: "Can you recover my car from near the M6 in Wolverhampton?", answer: "Yes. The M6 runs past Wolverhampton at junctions 10, 10a and 11. Give us a ring on 07725 943641 with the junction number and your direction of travel." },
     { question: "Can you recover my car from near Molineux Stadium?", answer: "Yes. Molineux Stadium is just north of the city centre. Tell us where your car is parked and we will arrange your recovery." },
     { question: "Do you work in Wolverhampton overnight?", answer: "Yes. Recovery in Wolverhampton is arranged by phone through the night. Ring 07725 943641." },
+    { question: "Can you send a recovery truck to Wolverhampton?", answer: "Yes. If your car needs a flatbed or wheel-lift tow in Wolverhampton, call 07725 943641 and tell us where the car is. We will arrange the truck from there." },
 ];
 
 const breadcrumbJsonLd = {
@@ -55,7 +56,7 @@ export default function Page() {
         </p>
       </Section>
       <FaqSection faqs={FAQS} heading="Questions about car recovery in Wolverhampton" />
-      <RelatedLinks heading="More car recovery near Birmingham" links={RELATED} />
+      <RelatedLinks heading="More car recovery near Wolverhampton" links={RELATED} />
       <CallCta heading="Broken down in Wolverhampton?" text="Call us now for car recovery in Wolverhampton. We are open 24 hours a day, every day." />
     </>
   );

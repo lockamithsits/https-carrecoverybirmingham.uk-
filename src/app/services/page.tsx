@@ -1,5 +1,5 @@
 import type { Metadata } from "next";
-import { PageHero, Section, RelatedLinks, CallCta } from "@/components/PageSections";
+import { PageHero, Section, FaqSection, RelatedLinks, CallCta } from "@/components/PageSections";
 
 export const metadata: Metadata = {
   title: "Car Recovery Services Birmingham | Call 07725 943641",
@@ -7,6 +7,12 @@ export const metadata: Metadata = {
   alternates: { canonical: "https://carrecoverybirmingham.uk/services/" },
   openGraph: { url: "https://carrecoverybirmingham.uk/services/" },
 };
+
+const FAQS = [
+    { question: "Which car recovery services are available near me?", answer: "Breakdown recovery, flatbed and wheel-lift towing, accident recovery, jump start, tyre change, fuel delivery, lockout, motorway recovery, vehicle transport and scrap collection are all arranged by phone in Birmingham. Call 07725 943641 and tell us what has happened to your car." },
+    { question: "Can you send a recovery truck near me?", answer: "Yes. If your car needs a flatbed or a wheel-lift tow in Birmingham, call 07725 943641 and tell us where the car is. We will arrange the truck from there." },
+    { question: "How do I find a recovery service near me?", answer: "Call 07725 943641 and tell us where your car is in Birmingham. We will tell you what help your car needs and arrange it by phone, 24 hours a day." },
+];
 
 const breadcrumbJsonLd = {
   "@context": "https://schema.org",
@@ -50,6 +56,7 @@ export default function Page() {
         <h3 className="mt-8 text-xl font-bold text-slate-900 first:mt-0">Cars at the end of the road</h3>
         <p className="mt-2">Scrap and non-runner collection takes away a car that will not start or is no longer worth repairing.</p>
       </Section>
+      <FaqSection faqs={FAQS} heading="Questions about car recovery services near you" />
       <RelatedLinks heading="All services" links={RELATED} />
       <CallCta heading="Not sure which service you need?" text="Call us and tell us what has happened to your car. We will work out what help it needs." />
     </>

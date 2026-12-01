@@ -13,6 +13,7 @@ const FAQS = [
     { question: "Can you recover my car from near Dudley Castle?", answer: "Yes. Dudley Castle is on the hill above the town centre. Call 07725 943641 and tell us where your car is parked." },
     { question: "Can you recover my car from near the M5 in Dudley?", answer: "Yes. The M5 is near Dudley at junction 2. Ring 07725 943641 with the junction number and the direction you are travelling." },
     { question: "Can I call for recovery in Dudley at night?", answer: "Yes. The phone is answered at night as well as during the day. Call 07725 943641." },
+    { question: "Do you offer breakdown recovery in Dudley?", answer: "Yes. Breakdown recovery in Dudley is arranged by phone, 24 hours a day, every day. Call 07725 943641 and tell us where your car is." },
 ];
 
 const breadcrumbJsonLd = {
@@ -55,7 +56,7 @@ export default function Page() {
         </p>
       </Section>
       <FaqSection faqs={FAQS} heading="Questions about car recovery in Dudley" />
-      <RelatedLinks heading="More car recovery near Birmingham" links={RELATED} />
+      <RelatedLinks heading="More car recovery near Dudley" links={RELATED} />
       <CallCta heading="Broken down in Dudley?" text="Call us now for car recovery in Dudley. We are open 24 hours a day, every day." />
     </>
   );

@@ -55,7 +55,7 @@ export default function Page() {
         </p>
       </Section>
       <FaqSection faqs={FAQS} heading="Questions about car recovery in Smethwick" />
-      <RelatedLinks heading="More car recovery near Birmingham" links={RELATED} />
+      <RelatedLinks heading="More car recovery near Smethwick" links={RELATED} />
       <CallCta heading="Broken down in Smethwick?" text="Call us now for car recovery in Smethwick. We are open 24 hours a day, every day." />
     </>
   );

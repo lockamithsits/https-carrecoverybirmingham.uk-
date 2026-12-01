@@ -1,9 +1,10 @@
 import type { Metadata } from "next";
+import Link from "next/link";
 import { PageHero, Section, Steps, FaqSection, CallCta, RelatedLinks } from "@/components/PageSections";
 
 export const metadata: Metadata = {
-  title: "24/7 Flatbed Towing Birmingham | Call 07725 943641",
-  description: "Need a flatbed or wheel-lift tow in Birmingham? Call 07725 943641 now. We are open 24 hours a day, every day, for towing help across the city.",
+  title: "24/7 Tow Service in Birmingham | Call 07725 943641",
+  description: "Need a tow service or recovery truck in Birmingham? Call 07725 943641 now. We are open 24 hours a day, every day, for flatbed and wheel-lift towing.",
   alternates: { canonical: "https://carrecoverybirmingham.uk/services/flatbed-wheel-lift-towing/" },
   openGraph: { url: "https://carrecoverybirmingham.uk/services/flatbed-wheel-lift-towing/" },
 };
@@ -13,6 +14,9 @@ const FAQS = [
     { question: "Can you tow a car that will not start?", answer: "Yes. A car that will not start can be loaded onto a flatbed. Tell us the car will not start when you call." },
     { question: "Can you tow an electric car?", answer: "Yes. Electric and hybrid vehicles can be towed. Tell us it is electric or hybrid when you call so the right method is used." },
     { question: "Where will my car be towed to?", answer: "To the place you agree with us on the phone — a garage, your home, or another address in Birmingham." },
+    { question: "What is a tow service?", answer: "A tow service moves a car that cannot be driven, using a flatbed truck or a wheel-lift. The car is loaded and taken to the place you agree with us on the phone." },
+    { question: "Can you send a recovery truck to me in Birmingham?", answer: "Yes. Call 07725 943641 and tell us where your car is in Birmingham. We will arrange a flatbed or wheel-lift truck from there." },
+    { question: "Do you offer a towing service in Birmingham?", answer: "Yes. Flatbed and wheel-lift towing are arranged by phone in Birmingham, 24 hours a day, every day. Call 07725 943641." },
 ];
 
 const breadcrumbJsonLd = {
@@ -70,8 +74,8 @@ export default function Page() {
         <p>Wheel-lift towing raises one end of the car and lets the other end roll behind the truck. It suits cars that can still roll on two wheels. When you call, tell us what happened to the car and we will arrange the towing method that fits it.</p>
       </Section>
       <Steps heading="How towing works" steps={STEPS} />
-      <Section heading="Vehicles we recover" tone="grey">
-        <p>A flatbed carries the whole vehicle, so it suits cars, vans and motorbikes, including electric and hybrid models. Tell us what vehicle you have when you call.</p>
+      <Section heading="Vehicles we tow" tone="grey">
+        <p>A flatbed carries the whole vehicle, so it suits cars, <Link href="/van-recovery-birmingham/" className="font-semibold text-safety-dark hover:underline">vans</Link> and motorbikes, including electric and hybrid models. Tell us what vehicle you have when you call.</p>
         <p>
           If your vehicle needs flatbed and wheel-lift towing in Birmingham, call 
           <a href="tel:+447725943641" className="font-semibold text-safety-dark hover:underline">
@@ -81,7 +85,7 @@ export default function Page() {
         </p>
       </Section>
       <FaqSection faqs={FAQS} heading="Questions about flatbed and wheel-lift towing" />
-      <RelatedLinks heading="Related car recovery services" links={RELATED} />
+      <RelatedLinks heading="Related to flatbed and wheel-lift towing" links={RELATED} />
       <CallCta heading="Need flatbed and wheel-lift towing now?" text="Call us now for flatbed and wheel-lift towing in Birmingham. We are open 24 hours a day, every day." />
     </>
   );

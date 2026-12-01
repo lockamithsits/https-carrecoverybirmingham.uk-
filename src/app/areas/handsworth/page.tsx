@@ -55,7 +55,7 @@ export default function Page() {
         </p>
       </Section>
       <FaqSection faqs={FAQS} heading="Questions about car recovery in Handsworth" />
-      <RelatedLinks heading="More car recovery near Birmingham" links={RELATED} />
+      <RelatedLinks heading="More car recovery near Handsworth" links={RELATED} />
       <CallCta heading="Broken down in Handsworth?" text="Call us now for car recovery in Handsworth. We are open 24 hours a day, every day." />
     </>
   );

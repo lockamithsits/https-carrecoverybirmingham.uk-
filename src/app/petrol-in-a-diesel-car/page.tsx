@@ -52,7 +52,7 @@ export default function Page() {
         <p>Call 07725 943641 and tell us what happened. We will arrange recovery in the same way, and the car can be taken to your home or your garage.</p>
       </Section>
       <FaqSection faqs={FAQS} heading="Questions about petrol in a diesel car" />
-      <RelatedLinks heading="Recovery help" links={RELATED} />
+      <RelatedLinks heading="More help with fuel problems" links={RELATED} />
       <CallCta heading="Wrong fuel in the tank?" text="Call us now for recovery help in Birmingham. We are open 24 hours a day, every day." />
     </>
   );

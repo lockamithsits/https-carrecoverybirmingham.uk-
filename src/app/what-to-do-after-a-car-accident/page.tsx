@@ -64,8 +64,8 @@ export default function Page() {
         <p>We will arrange the recovery by phone and take the car to your home or your garage. Take your belongings with you before the car is loaded, and keep your phone with you so we can reach you.</p>
       </Section>
       <FaqSection faqs={FAQS} heading="Questions about what to do after an accident" />
-      <RelatedLinks heading="Recovery help" links={RELATED} />
-      <CallCta heading="Need accident recovery now?" text="Ring 07725 943641 and we will arrange the recovery. We are open 24 hours a day, every day." />
+      <RelatedLinks heading="More help after an accident" links={RELATED} />
+      <CallCta heading="Need your car recovered after an accident?" text="Ring 07725 943641 and we will arrange the recovery. We are open 24 hours a day, every day." />
     </>
   );
 }

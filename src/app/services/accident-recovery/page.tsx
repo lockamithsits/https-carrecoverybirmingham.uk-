@@ -13,6 +13,7 @@ const FAQS = [
     { question: "Can you recover a car with a smashed wheel?", answer: "Yes. A car with a damaged wheel can be loaded onto a flatbed. Tell us about the damage when you call." },
     { question: "Will you take my car to a garage?", answer: "Yes. We take your car to the garage, home or other address you agree with us on the phone." },
     { question: "What if my car is blocking the road after an accident?", answer: "Stay somewhere safe and call 07725 943641. Tell us where the car is and we will arrange for it to be recovered from the road." },
+    { question: "Is accident recovery the same as emergency vehicle recovery?", answer: "Accident recovery is a type of emergency vehicle recovery. If your car has been in an accident and cannot be driven, call 07725 943641 and we will arrange for it to be recovered from the scene." },
 ];
 
 const breadcrumbJsonLd = {
@@ -50,6 +51,7 @@ const RELATED = [
     { href: "/services/jump-start/", label: "Jump Start" },
     { href: "/services/tyre-change/", label: "Tyre Change" },
     { href: "/services/fuel-delivery/", label: "Fuel Delivery" },
+    { href: "/what-to-do-after-a-car-accident/", label: "What to Do After a Car Accident" },
     { href: "/areas-we-cover/", label: "Car recovery in your area" },
 ];
 
@@ -70,7 +72,7 @@ export default function Page() {
         <p>If your car has been in an accident, do not try to drive it if you are unsure it is safe. Call us from a safe place and describe the damage. We will arrange the recovery and agree with you where the car should go.</p>
       </Section>
       <Steps heading="How accident recovery works" steps={STEPS} />
-      <Section heading="Vehicles we recover" tone="grey">
+      <Section heading="Vehicles we recover after an accident" tone="grey">
         <p>After an accident we recover damaged cars and vans, motorbikes, and electric or hybrid vehicles, from anywhere in Birmingham.</p>
         <p>
           If your vehicle needs accident recovery in Birmingham, call 
@@ -81,7 +83,7 @@ export default function Page() {
         </p>
       </Section>
       <FaqSection faqs={FAQS} heading="Questions about accident recovery" />
-      <RelatedLinks heading="Related car recovery services" links={RELATED} />
+      <RelatedLinks heading="Related to accident recovery" links={RELATED} />
       <CallCta heading="Need accident recovery now?" text="Call us now for accident recovery in Birmingham. We are open 24 hours a day, every day." />
     </>
   );

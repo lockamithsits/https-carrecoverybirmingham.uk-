@@ -29,6 +29,7 @@ const RELATED = [
     { href: "/services/breakdown-recovery/", label: "Breakdown Recovery" },
     { href: "/services/vehicle-transport/", label: "Vehicle Transport" },
     { href: "/motorcycle-and-4x4-recovery/", label: "Motorcycle and 4x4 Recovery" },
+    { href: "/van-recovery-birmingham/", label: "Van Recovery" },
 ];
 
 export default function Page() {
@@ -52,7 +53,7 @@ export default function Page() {
         <p>Confirm where the car is going before it is loaded. If the destination has changed since you called, say so now — it is much easier to change the plan before loading than after.</p>
       </Section>
       <FaqSection faqs={FAQS} heading="Questions about preparing for recovery" />
-      <RelatedLinks heading="Recovery help" links={RELATED} />
+      <RelatedLinks heading="More recovery preparation help" links={RELATED} />
       <CallCta heading="Waiting for recovery?" text="Call us now if anything has changed. We are open 24 hours a day, every day." />
     </>
   );

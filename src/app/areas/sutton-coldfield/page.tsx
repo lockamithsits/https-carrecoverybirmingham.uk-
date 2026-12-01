@@ -55,7 +55,7 @@ export default function Page() {
         </p>
       </Section>
       <FaqSection faqs={FAQS} heading="Questions about car recovery in Sutton Coldfield" />
-      <RelatedLinks heading="More car recovery near Birmingham" links={RELATED} />
+      <RelatedLinks heading="More car recovery near Sutton Coldfield" links={RELATED} />
       <CallCta heading="Broken down in Sutton Coldfield?" text="Call us now for car recovery in Sutton Coldfield. We are open 24 hours a day, every day." />
     </>
   );

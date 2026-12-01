@@ -70,7 +70,7 @@ export default function Page() {
         <p>When you call, we will ask where your car is and what has happened. Tell us if the car battery is flat, if the central locking is not working, or if a door handle is broken. That tells us what help your car needs.</p>
       </Section>
       <Steps heading="How lockout help works" steps={STEPS} />
-      <Section heading="Vehicles we recover" tone="grey">
+      <Section heading="Vehicles we unlock" tone="grey">
         <p>If you are locked out of your car, van or motorbike — including electric and hybrid models — we can help you get back in. Tell us the make and model when you call.</p>
         <p>
           If your vehicle needs vehicle lockout in Birmingham, call 
@@ -81,7 +81,7 @@ export default function Page() {
         </p>
       </Section>
       <FaqSection faqs={FAQS} heading="Questions about vehicle lockout" />
-      <RelatedLinks heading="Related car recovery services" links={RELATED} />
+      <RelatedLinks heading="Related to vehicle lockout" links={RELATED} />
       <CallCta heading="Need vehicle lockout now?" text="Call us now for vehicle lockout in Birmingham. We are open 24 hours a day, every day." />
     </>
   );

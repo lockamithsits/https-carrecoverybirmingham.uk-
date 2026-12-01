@@ -50,6 +50,7 @@ const RELATED = [
     { href: "/services/lockout/", label: "Vehicle Lockout" },
     { href: "/services/motorway-recovery/", label: "Motorway Recovery" },
     { href: "/services/vehicle-transport/", label: "Vehicle Transport" },
+    { href: "/petrol-in-a-diesel-car/", label: "Petrol in a Diesel Car" },
     { href: "/areas-we-cover/", label: "Car recovery in your area" },
 ];
 
@@ -70,7 +71,7 @@ export default function Page() {
         <p>If you have put the wrong fuel in your car, do not start the engine. Petrol in a diesel car, or diesel in a petrol car, can damage the engine if the car is driven. Call us, tell us what fuel went in, and we will arrange recovery for the car.</p>
       </Section>
       <Steps heading="How fuel delivery works" steps={STEPS} />
-      <Section heading="Vehicles we recover" tone="grey">
+      <Section heading="Vehicles we deliver fuel to" tone="grey">
         <p>We bring fuel to cars, vans and motorbikes that have run out, including electric and hybrid vehicles with a fuel tank. Tell us which fuel your car takes when you call.</p>
         <p>
           If your vehicle needs fuel delivery in Birmingham, call 
@@ -81,7 +82,7 @@ export default function Page() {
         </p>
       </Section>
       <FaqSection faqs={FAQS} heading="Questions about fuel delivery" />
-      <RelatedLinks heading="Related car recovery services" links={RELATED} />
+      <RelatedLinks heading="Related to fuel delivery" links={RELATED} />
       <CallCta heading="Need fuel delivery now?" text="Call us now for fuel delivery in Birmingham. We are open 24 hours a day, every day." />
     </>
   );

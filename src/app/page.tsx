@@ -29,6 +29,41 @@ const FAQS = [
     answer:
       "We operate in Birmingham and the towns around it — Solihull, Sutton Coldfield, Edgbaston, Erdington, Handsworth, Smethwick, Dudley, Walsall, Wolverhampton and West Bromwich.",
   },
+  {
+    question: "How much does car recovery in Birmingham cost?",
+    answer:
+      "Call us on 07725 943641 for a fixed quote for your car and where it is. There is no price list here because the price depends on the car and the place it needs to be recovered from.",
+  },
+  {
+    question: "Do you offer 24/7 car recovery in Birmingham?",
+    answer:
+      "Yes. We are open 24 hours a day, every day, including nights, weekends and bank holidays. Call 07725 943641 at any hour.",
+  },
+  {
+    question: "Can I get car recovery near me in Birmingham?",
+    answer:
+      "Yes. If you are in Birmingham, call 07725 943641 and tell us where your car is. We will arrange your recovery from there, 24 hours a day.",
+  },
+  {
+    question: "What is emergency vehicle recovery?",
+    answer:
+      "Emergency vehicle recovery is recovery for a vehicle that has broken down or been in an accident and cannot be driven. Call 07725 943641 and tell us where the vehicle is and what has happened to it.",
+  },
+  {
+    question: "My car is stuck in Birmingham. Can you recover it?",
+    answer:
+      "Yes. If your car is stuck and cannot be driven, call 07725 943641. Tell us where the car is and whether it can roll, and we will arrange the recovery.",
+  },
+  {
+    question: "Do you recover vehicles in Birmingham, UK?",
+    answer:
+      "Yes. We arrange vehicle recovery across Birmingham in the UK, 24 hours a day, every day. Call 07725 943641 and tell us where your vehicle is.",
+  },
+  {
+    question: "How do I choose a reliable car recovery company in Birmingham?",
+    answer:
+      "Ask what the recovery covers, where the car will be taken, and how the price is worked out before you agree. We arrange recovery by phone, 24 hours a day, and give you a fixed quote for your car when you call 07725 943641.",
+  },
 ];
 
 const faqJsonLd = {
@@ -71,6 +106,38 @@ export default function Home() {
           </p>
           <p className="mt-4 text-sm text-slate-300">
             Open 24 hours, every day — including nights, weekends and bank holidays.
+          </p>
+        </div>
+      </section>
+
+      {/* What car recovery in Birmingham is */}
+      <section className="bg-white">
+        <div className="mx-auto max-w-5xl px-4 py-14 sm:px-6">
+          <h2 className="text-2xl font-bold text-slate-900 sm:text-3xl">
+            What is car recovery in Birmingham?
+          </h2>
+          <p className="mt-6 leading-relaxed text-slate-700">
+            Car recovery in Birmingham is the service that moves a car that cannot be driven —
+            after a breakdown or an accident — from where it stopped to a garage, your home, or
+            another place you agree on the phone.
+          </p>
+          <p className="mt-4 leading-relaxed text-slate-700">
+            Car Recovery Birmingham arranges{" "}
+            <Link
+              href="/services/"
+              className="font-semibold text-safety-dark hover:underline"
+            >
+              car recovery services
+            </Link>{" "}
+            across Birmingham and the{" "}
+            <Link
+              href="/areas-we-cover/"
+              className="font-semibold text-safety-dark hover:underline"
+            >
+              towns around it
+            </Link>
+            , 24 hours a day, every day. Recovery is arranged by phone only: call 07725
+            943641, tell us where your car is, and we will arrange it from there.
           </p>
         </div>
       </section>
@@ -122,7 +189,7 @@ export default function Home() {
               </p>
             </div>
             <div className="rounded-xl border border-slate-200 bg-white p-6">
-              <h3 className="text-lg font-semibold text-slate-900">Birmingham</h3>
+              <h3 className="text-lg font-semibold text-slate-900">Across Birmingham</h3>
               <p className="mt-2 text-slate-700">
                 Car recovery in Birmingham. Tell us where you are in the city and we will
                 arrange your recovery.

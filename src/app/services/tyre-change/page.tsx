@@ -70,7 +70,7 @@ export default function Page() {
         <p>Not every car carries a spare wheel, and some spares are only for short, slow driving. Tell us whether your car has a spare when you call. If there is no spare, or the wheel itself is damaged, we will arrange recovery instead.</p>
       </Section>
       <Steps heading="How a tyre change works" steps={STEPS} />
-      <Section heading="Vehicles we recover" tone="grey">
+      <Section heading="Vehicles we change tyres on" tone="grey">
         <p>We change tyres on cars, vans and motorbikes, including electric and hybrid models. Tell us the tyre size if you know it, and where the spare is kept.</p>
         <p>
           If your vehicle needs tyre change in Birmingham, call 
@@ -81,7 +81,7 @@ export default function Page() {
         </p>
       </Section>
       <FaqSection faqs={FAQS} heading="Questions about tyre change" />
-      <RelatedLinks heading="Related car recovery services" links={RELATED} />
+      <RelatedLinks heading="Related to tyre change" links={RELATED} />
       <CallCta heading="Need tyre change now?" text="Call us now for tyre change in Birmingham. We are open 24 hours a day, every day." />
     </>
   );
